@@ -150,7 +150,7 @@
     <string name="switchedoff_group_ads">Anúncios e fileiras patrocinadas</string>
     <string name="switchedoff_group_tracking">Rastreamento e análises</string>
     <string name="switchedoff_group_nobody">Apps que ninguém pediu</string>
-    <string name="switchedoff_group_brand">Extras — {brand}</string>
+    <string name="switchedoff_group_brand">Extras: {brand}</string>
     <string name="switchedoff_group_shop">Loja e modo de demonstração</string>
     <string name="switchedoff_group_needed">Necessários para a nova tela inicial</string>
     <string name="switchedoff_group_other">Escolhidos em Personalizar</string>
