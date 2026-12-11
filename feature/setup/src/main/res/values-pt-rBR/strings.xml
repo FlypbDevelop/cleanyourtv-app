@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Clean Your TV, :feature:setup. Strings em português brasileiro (pt-BR).
+  Toda string com argumento usa ICU MessageFormat com argumentos NOMEADOS entre chaves,
+  formatada pelo helper de mensagens do app (android.icu.text.MessageFormat). Sem placeholders
+  printf, sem elementos plurals do Android. Contagens passam pelo seletor plural.
+  Telas: probing, S3, S3a, S3b, S4a, S4b, S4c, S4d, S4e, falha de instalação, S5 Done, fluxo de
+  reinicialização, confirmação de credencial, notificação em primeiro plano. Strings com sinal
+  de porcentagem têm formatted="false" para o lint não lê-las como printf.
+  Omitida por translatable="false" no original: fire_tv_name.
+-->
+<resources>
+
+    <!-- Shared button words -->
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Concluído</string>
+    <string name="action_undo">Desfazer</string>
+
+    <!-- Credential prompt (D17) -->
+    <string name="gate_title">Confirme que é você</string>
+    <string name="gate_subtitle">Antes de mudarmos qualquer coisa em {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">Não conseguimos confirmar que é você, então nada foi alterado.</string>
+
+    <!-- Notifications (D18, D16) -->
+    <string name="notify_channel_name">Configurando uma TV</string>
+    <string name="notify_channel_description">Mostra o andamento enquanto o celular muda coisas na sua TV e avisa quando olhar para a TV.</string>
+    <string name="notify_progress" formatted="false">Configurando {tv}, {percent}%</string>
+    <string name="notify_look">Olhe para a TV. Toque para responder.</string>
+    <string name="notify_rationale">Vamos vibrar quando for hora de olhar para a TV. Permita as notificações para isso funcionar com o celular no bolso.</string>
+    <string name="notify_rationale_allow">Permitir notificações</string>
+    <string name="notify_rationale_skip">Agora não</string>
+
+    <!-- S2d to S3: probing -->
+    <string name="probing_line">Lendo o que há na TV...</string>
+    <string name="probing_progress_cd">Lendo o que há na TV</string>
+
+    <!-- Stop: probe failure -->
+    <string name="stop_probe_failed_title">Não conseguimos ler o que há na TV</string>
+    <string name="stop_probe_failed_body">A TV parou de responder enquanto a líamos. Nada foi alterado. Verifique se ela continua ligada e tente de novo.</string>
+    <string name="stop_probe_failed_primary">Tentar de novo</string>
+    <string name="stop_probe_failed_secondary">Voltar</string>
+    <string name="stop_probe_failed_tertiary">Mostrar detalhes</string>
+    <string name="stop_plan_refused_title">Não conseguimos fazer um plano seguro para esta TV</string>
+    <string name="stop_plan_refused_body">A TV respondeu, mas o que encontramos nela não cabe em um plano que temos certeza de ser seguro, então paramos antes de fazer qualquer coisa. Nada foi alterado. Relatar um problema nos envia o motivo, para podermos corrigir.</string>
+
+    <!-- S3 What we found -->
+    <string name="found_title">{count, plural, =0 {Nada para desativar. Quer a nova tela inicial?} one {Encontramos uma coisa para desativar} other {Encontramos # coisas para desativar}}</string>
+    <string name="found_headline">{count, plural, =0 {Nada para desativar. Quer a nova tela inicial?} one {coisa para desativar} other {coisas para desativar}}</string>
+    <string name="found_overline">Encontramos</string>
+    <string name="found_zero_body">Esta TV já está organizada.</string>
+    <!-- 0.4.7 (UX finding 5, PM 7): nada para desativar enquanto a TV mantém a própria tela inicial -->
+    <string name="found_title_zero_kept">Nada para desativar</string>
+    <string name="found_zero_kept_body">Esta TV já está organizada e mantém a própria tela inicial, então não há nada a fazer.</string>
+    <string name="found_zero_kept_unknown_body">Não tínhamos certeza sobre nada nesta TV, e ela mantém a própria tela inicial, então ainda não há nada a fazer. Fazemos uma lista a partir de relatórios como o seu e vamos comentar na sua issue quando houver uma para testar.</string>
+    <string name="found_switch_home">Trocar a tela inicial</string>
+    <string name="found_group_ads">Anúncios e fileiras patrocinadas</string>
+    <string name="found_group_tracking">Rastreamento e análises</string>
+    <string name="found_group_nobody">Apps que ninguém pediu</string>
+    <string name="found_group_brand">Extras {brand}</string>
+    <string name="found_group_shop">Loja e modo de demonstração</string>
+    <string name="found_group_needed">Necessário para a nova tela inicial</string>
+    <string name="found_group_count_cd">{group}: {count, plural, one {# coisa} other {# coisas}}</string>
+    <string name="found_see_list">Ver a lista</string>
+    <string name="found_keep_intro">Mantemos tudo o que você usa:</string>
+    <string name="found_keep_paragraph">Mantemos tudo o que você usa: {apps}, {fixed}.</string>
+    <string name="found_keep_paragraph_no_apps">Mantemos tudo o que você usa: {fixed}.</string>
+    <string name="found_keep_fixed">TV ao vivo e HDMI, o controle remoto, o teclado, o Chromecast, o assistente de voz e as atualizações de software</string>
+    <!-- UX finding 25: uma Fire TV não tem Chromecast -->
+    <string name="found_keep_fixed_fire">TV ao vivo e HDMI, o controle remoto, o teclado, o assistente de voz e as atualizações de software</string>
+    <string name="found_home_row">Tela inicial: {dock}</string>
+    <!-- O dock com fileiras abaixo: os apps do dock e quantos mais estão nas fileiras -->
+    <string name="found_home_row_rows">Tela inicial: {dock}, mais {count, plural, one {# app} other {# apps}} abaixo</string>
+    <string name="found_home_row_cd">Dock da tela inicial: {dock}</string>
+    <string name="found_home_change">Alterar</string>
+    <!-- Dock vazio: a linha nomeia a nova tela inicial em vez de uma lista em branco -->
+    <string name="found_home_row_empty">Sua nova tela inicial</string>
+    <string name="found_safety">Um ponto de restauração é salvo antes, então tudo pode ser reativado.</string>
+    <string name="found_make_clean">Fazer a limpeza</string>
+    <string name="found_customise">Personalizar</string>
+    <!-- D36 (RF-LAUNCHER-240 F1): o plano substitui um app de tela inicial assinado com outra chave -->
+    <string name="found_replaces_launcher">Substitui o app de tela inicial já presente nesta TV. O visual, a ordem dos apps, as configurações e as respostas dos cartões começam do zero.</string>
+    <string name="found_tcl_remote_keys">Na TCL Google TV, os botões Configurações (engrenagem), Netflix e YouTube do controle param de funcionar com a nova tela inicial. Para tê-los de volta, escolha Usar a tela inicial da própria TV na página Tela inicial.</string>
+    <!-- Issue #3059: Google TV de outra marca que não TCL, cujo botão Configurações pode parar -->
+    <string name="found_google_tv_settings_key">Na Google TV, o botão Configurações (engrenagem) do controle abre o painel de configurações da própria Google TV, que em muitas TVs também tem as configurações de imagem e som da entrada que você está assistindo. Com a nova tela inicial, ele pode parar de funcionar. Para tê-lo de volta, escolha Usar a tela inicial da própria TV na página Tela inicial.</string>
+    <string name="found_no_lock">Sem bloqueio de tela neste celular, então não podemos confirmar duas vezes que é você.</string>
+    <!-- Modelo desconhecido (sem perfil) -->
+    <string name="found_unknown_title">{count, plural, =0 {Não encontramos nada de que tenhamos certeza} one {Encontramos uma coisa de que temos certeza} other {Encontramos # coisas de que temos certeza}}</string>
+    <string name="found_unknown_headline">{count, plural, =0 {Não encontramos nada de que tenhamos certeza} one {coisa de que temos certeza} other {coisas de que temos certeza}}</string>
+    <string name="found_unknown_body">Ainda não conhecemos esta TV exata, então estamos tendo cuidado. Mais coisas poderão ser desativadas quando tivermos uma lista para esta TV. Ajude a adicionar esta TV cria uma.</string>
+    <string name="found_help_add_tv">Ajude a adicionar esta TV</string>
+    <!-- 0.4.7: o relatório desta TV já foi enviado antes (SentReports) -->
+    <string name="found_report_sent">Você enviou o relatório desta TV em {date}. Vamos comentar na sua issue quando houver novidades. Você pode enviá-lo de novo.</string>
+    <!-- 0.4.7, estado "tela inicial mantida" (HomeKept): uma linha de resultado em cada tela,
+         um motivo curto por bloco e o motivo longo na folha Por quê. -->
+    <string name="kept_outcome">A TV mantém a própria tela inicial.</string>
+    <!-- RFC-HELPER-1 (versão de teste): resultado com o ajudante do botão Home -->
+    <string name="helper_outcome">O botão Home abre a nova tela inicial.</string>
+    <string name="helper_outcome_body">A da própria TV continua ativa, então a transmissão continua funcionando.</string>
+    <string name="kept_outcome_short">Tela inicial: a da própria TV</string>
+    <string name="kept_why">Por quê</string>
+    <string name="kept_why_title">Por que a TV mantém a própria tela inicial</string>
+    <string name="kept_what_changes_title">O que mudaria isso</string>
+    <string name="kept_tv_list">Ver quais TVs recebem a nova tela inicial</string>
+    <string name="kept_clean_up_note">Ainda desativamos os anúncios, o rastreamento e os apps rodando em segundo plano. Os anúncios exibidos pela tela inicial da própria TV continuam com ela.</string>
+    <!-- Os motivos curtos, um por HomeBlock -->
+    <string name="kept_reason_tv_refuses">TVs {brand} só permitem a própria tela inicial.</string>
+    <string name="kept_reason_fire_tv">A Fire TV só permite a própria tela inicial.</string>
+    <string name="kept_reason_old_android">A nova tela inicial precisa do Android 8 ou mais recente.</string>
+    <string name="kept_reason_unknown_home">Não conhecemos a tela inicial desta TV bem o bastante para trocá-la com segurança.</string>
+    <string name="kept_reason_wizard_wifi">O assistente de configuração dela guarda o Wi-Fi, e a troca precisa do assistente desativado.</string>
+    <string name="kept_reason_wizard_wifi_unknown">Não conseguimos verificar quem salvou o Wi-Fi dela.</string>
+    <string name="kept_reason_casting">A troca interromperia a transmissão de celulares depois de cada reinicialização.</string>
+    <string name="kept_reason_boot_loop">A troca pode impedir TVs desta família de ligarem.</string>
+    <string name="kept_reason_remote_buttons">Os botões de apps do controle só funcionam com a tela inicial da própria TV.</string>
+    <string name="kept_reason_wizard_stays_on">O assistente de configuração dela continuaria ativo, e isso pode travar a TV.</string>
+    <string name="kept_reason_home_changed">A tela inicial dela já foi alterada, então deixamos como está.</string>
+    <string name="kept_reason_other_home">Outro app de tela inicial está configurado nela.</string>
+    <string name="kept_reason_vendor_home">Um serviço do sistema também responde ao botão Home.</string>
+    <string name="kept_reason_patchwall_feeds">O PatchWall está ativo enquanto o Mi TV+ está desativado. Desative o PatchWall para receber a nova.</string>
+    <string name="kept_reason_none">A troca não é possível nesta TV agora.</string>
+    <!-- Os motivos longos (folha Por quê) -->
+    <string name="found_home_tv_refuses">TVs {brand} só permitem a própria tela inicial, e a nova não pode ser instalada. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_fire_tv">A Fire TV só permite a própria tela inicial, e a nova não pode ser instalada. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_old_android">A nova tela inicial precisa do Android 8 ou mais recente, e esta TV usa uma versão mais antiga. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_changed">A tela inicial desta TV já foi alterada, por outro app ou por uma alteração anterior, e não desfazemos uma escolha assim. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_unknown_stock">Não conhecemos a tela inicial da própria TV bem o bastante para trocá-la com segurança. Então esta TV mantém a própria tela inicial.</string>
+    <!-- RF-SAFETY-250: trocas de tela inicial puladas antes por segurança -->
+    <string name="found_home_wizard_wifi">O Wi-Fi desta TV foi salvo pelo assistente de configuração dela. A nova tela inicial precisa do assistente desativado, o que faria esquecer o Wi-Fi, e com o assistente ativo a TV pode travar. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_wizard_wifi_unlisted">O Wi-Fi desta TV foi salvo pelo assistente de configuração dela, e ainda não conhecemos esta TV bem o bastante para desativar o assistente com segurança. Com o assistente ativo, uma nova tela inicial pode travar a TV. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_wizard_wifi_unknown">Não conseguimos verificar quem salvou o Wi-Fi desta TV. A nova tela inicial precisa do assistente de configuração desativado, o que poderia fazer esquecer o Wi-Fi, e com o assistente ativo a TV pode travar. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_casting">Neste aparelho Google, a nova tela inicial precisa do assistente de configuração desativado, e sem ele a transmissão de celulares para de funcionar depois de cada reinicialização. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_boot_loop">Nesta família de TVs, o assistente de configuração volta a cada reinicialização e, com a tela inicial da própria TV desativada, isso pode impedir a TV de ligar. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_remote_buttons">Nesta TV, os botões de apps do controle (Netflix, YouTube, Prime Video e YouTube Music) só funcionam pela tela inicial dela. Então esta TV mantém a própria tela inicial.</string>
+    <!-- beta3: outro app de tela inicial reivindica o Home -->
+    <!-- beta4: um serviço do sistema também responde ao Home (issue #825) -->
+    <string name="found_home_vendor_home">Nesta TV, um serviço do sistema também responde ao botão Home. Uma TV assim não ligou depois da troca da tela inicial. Então esta TV mantém a própria tela inicial.</string>
+    <!-- beta4: PatchWall ativo enquanto Mi TV+ ou seu conteúdo web está desativado (issue #945) -->
+    <string name="found_home_patchwall_feeds">O PatchWall está ativo aqui enquanto o Mi TV+ ou seu conteúdo web está desativado. Uma TV assim não ligou depois da troca da tela inicial. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_other_home">Outro app de tela inicial está configurado nesta TV, e não desativamos apps que não conhecemos. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_wizard_stays_on">Não conhecemos esta TV bem o bastante para desativar o assistente de configuração dela e, com o assistente ativo e a tela inicial da própria TV desativada, a TV pode travar. Então esta TV mantém a própria tela inicial.</string>
+    <string name="found_home_none">A troca da tela inicial não é possível nesta TV como ela está agora. Então esta TV mantém a própria tela inicial.</string>
+    <!-- O que mudaria isso (folha Por quê), quando algo pode -->
+    <string name="kept_next_wifi">Para mudar isso, esqueça todas as redes Wi-Fi salvas na TV e conecte-se à sua de novo. Só o cabo não muda isso. Depois execute a Configuração de novo.</string>
+    <string name="kept_next_wifi_unknown">Executar a Configuração de novo verifica mais uma vez.</string>
+    <string name="kept_next_home_changed">Se você quiser a nova tela inicial, defina a tela inicial da própria TV de volta como Home nas configurações da TV e execute a Configuração de novo.</string>
+    <string name="kept_next_other_home">Para usar a nova, remova esse app e execute a Configuração de novo. Ou nos conte com Relatar um problema.</string>
+    <string name="kept_next_patchwall_feeds">Para receber a nova, desative o PatchWall em Anúncios e fileiras patrocinadas, em Personalizar.</string>
+    <string name="kept_next_list">O que mudaria isso é uma lista feita para esta TV. Ajude a adicionar esta TV nos envia o relatório dela; fazemos a lista a partir de relatórios como o seu e comentamos na sua issue quando houver uma para testar.</string>
+    <string name="kept_next_nothing">Isso vem da própria TV, então nenhuma atualização deste app muda isso. A limpeza é tudo o que ela recebe.</string>
+
+    <!-- S3a Customise sheet -->
+    <string name="customise_title">Personalizar</string>
+    <string name="customise_live">{total, plural, other {{off} de # desativados}}</string>
+    <string name="customise_nothing_deleted">Nada é apagado; \"desativado\" significa dormindo.</string>
+    <string name="customise_show_fewer">Mostrar menos</string>
+    <string name="customise_group_voice">Assistente de voz</string>
+    <string name="customise_group_cast">Chromecast</string>
+    <string name="customise_group_updates">Atualizações de software</string>
+    <string name="customise_group_streaming">Apps de streaming que você não usa</string>
+    <string name="customise_group_brand_features">Recursos {brand}</string>
+    <string name="customise_updates_note">Mantido ativo para a TV continuar recebendo correções de segurança. Desativar também para os avisos de atualização.</string>
+    <!-- 0.4.7 (UX finding 3): as linhas da própria tela inicial nas palavras do app, por HomeRole -->
+    <string name="customise_wizard_name">Assistente de configuração</string>
+    <string name="customise_wizard_off">Desativado como parte da troca da tela inicial. Volta se você desfizer.</string>
+    <string name="customise_own_home_off">A tela inicial da própria TV. Desativada só depois que a nova funcionar.</string>
+    <string name="customise_switch_part">Parte da troca da tela inicial; volta se a troca for desfeita.</string>
+    <string name="customise_wizard_kept">Continua ativo. Esta TV mantém a própria tela inicial, e o assistente de configuração continua com ela.</string>
+    <string name="customise_wizard_helper">Continua ativo. O ajudante do botão Home funciona com a tela inicial da própria TV e o assistente de configuração dela.</string>
+    <string name="customise_own_home_helper">A tela inicial da própria TV. Ela continua ativa, e o botão Home abre a nova.</string>
+    <string name="customise_own_home_kept">A tela inicial da própria TV. Ela continua, porque esta TV a mantém.</string>
+    <string name="customise_protected_title">Mantemos estes</string>
+    <string name="customise_protected_pill">Protegido</string>
+    <string name="customise_protected_why_title">Por que mantemos isto</string>
+    <string name="customise_group_home">Tela inicial</string>
+    <string name="customise_dock_row">Dock: {names}</string>
+    <string name="customise_dock_row_rows">Dock: {names}, mais {count, plural, one {# app} other {# apps}} {rows, plural, one {na fileira} other {nas fileiras}} abaixo</string>
+    <string name="customise_dock_row_empty">Dock</string>
+    <string name="customise_look_row">Visual: {theme}</string>
+    <!-- 0.4.7: o {theme} das duas linhas para um visual com foto da pessoa ou imagem da galeria -->
+    <string name="customise_look_photo">{style} com sua foto</string>
+    <string name="customise_look_picture">{style} com {picture}</string>
+    <!-- 0.4.0: o visual e seus apps em uma fileira, quando não é a do próprio visual -->
+    <string name="customise_look_row_count">Visual: {theme}, {count, plural, one {# app em uma fileira} other {# apps em uma fileira}}</string>
+    <!-- look2: recorte da foto no passo de visual da Configuração -->
+    <string name="look_photo_after">Nada foi enviado ainda. Vai para a TV quando você tocar em Fazer a limpeza.</string>
+    <!-- RFC-CURTAIN-1: só Personalizado; a TV mostra o andamento enquanto o celular trabalha -->
+    <string name="customise_group_tv">Na TV</string>
+    <string name="customise_show_on_tv">Mostrar o andamento na TV</string>
+    <string name="customise_show_on_tv_note">A TV mostra cada passo enquanto trabalhamos</string>
+    <string name="customise_group_afterwards">Depois</string>
+    <string name="customise_keep_debugging">Manter a depuração pela rede ativa</string>
+    <string name="customise_keep_debugging_warning">Outros no seu Wi-Fi poderiam pedir para conectar</string>
+    <string name="customise_group_commands">Mostrar comandos</string>
+    <string name="customise_commands_intro">Todos os comandos que executaríamos, em ordem.</string>
+    <string name="customise_copy_commands">Copiar como comandos</string>
+    <string name="customise_commands_copied">Copiado</string>
+    <string name="customise_snackbar_kept">{name} será mantido.</string>
+    <string name="customise_snackbar_off">{name} será desativado.</string>
+    <!-- 0.4.7 (UX finding 15): um interruptor do PatchWall que muda a decisão diz isso -->
+    <string name="customise_snackbar_off_home_back">{name} será desativado. A nova tela inicial voltou ao plano.</string>
+    <string name="customise_snackbar_kept_home_own">{name} será mantido. A TV mantém a própria tela inicial.</string>
+
+    <!-- Themes (S3a theme picker) -->
+    <string name="theme_default">Padrão</string>
+    <string name="theme_aurora">Aurora</string>
+    <string name="theme_six_columns">Seis colunas</string>
+    <string name="theme_card_cd">{name}. {description}</string>
+    <string name="theme_card_selected_cd">{name}, selecionado. {description}</string>
+
+    <!-- S3b Your dock (sheet) -->
+    <string name="dock_title">Seu dock</string>
+    <string name="dock_body">Até {count, spellout} na parte de baixo. Arraste um app pelos pontos para mudar a ordem.</string>
+
+    <!-- S4a Making it clean -->
+    <string name="working_title">Fazendo a limpeza</string>
+    <string name="working_step_restore_active">Salvando um ponto de restauração...</string>
+    <string name="working_step_restore_done">Ponto de restauração salvo</string>
+    <string name="working_group_ads">Anúncios</string>
+    <string name="working_group_tracking">Rastreamento</string>
+    <string name="working_group_nobody">Apps que ninguém pediu</string>
+    <string name="working_group_brand">Extras {brand}</string>
+    <string name="working_group_shop">Loja e modo de demonstração</string>
+    <string name="working_step_group_active">{total, plural, other {{group}: {done} de #...}}</string>
+    <string name="working_step_group_done">{count, plural, other {{group}: pronto (#)}}</string>
+    <string name="working_step_install_active">Instalando a nova tela inicial</string>
+    <string name="working_step_install_done">Nova tela inicial instalada</string>
+    <string name="working_step_replace_active">Substituindo o app de tela inicial</string>
+    <string name="working_step_replace_done">App de tela inicial substituído</string>
+    <string name="working_step_home_active">Trocando o Home</string>
+    <string name="working_step_home_done">Home trocado</string>
+    <string name="working_step_done_cd">{step}, concluído</string>
+    <string name="working_thumbnail_caption">Ao vivo da TV</string>
+    <string name="working_thumbnail_cd">Ao vivo da TV</string>
+    <string name="working_keep_on">Mantenha a TV ligada. Você pode largar o celular; vamos vibrar quando for hora de olhar para a TV.</string>
+    <!-- 0.4.7 (UX finding 10): nenhuma verificação da tela inicial vem -->
+    <string name="working_keep_on_no_check">Mantenha a TV ligada. Você pode largar o celular; vamos vibrar quando terminar.</string>
+    <string name="working_stop">Parar e desfazer</string>
+    <string name="working_putting_back">Reativando a tela inicial da própria TV...</string>
+    <string name="working_stopping">Parando e desfazendo o que fizemos...</string>
+
+    <!-- S4b Can you see it? -->
+    <string name="check_overline">Olhe para a TV</string>
+    <string name="check_title">Você consegue ver?</string>
+    <string name="check_thumbnail_cd">{count, plural, =0 {A TV mostra a nova tela inicial com o dock vazio} one {A TV mostra a nova tela inicial com um app no dock} other {A TV mostra a nova tela inicial com # apps no dock}}</string>
+    <string name="check_dock_sentence">A nova tela inicial, com {dock} na parte de baixo.</string>
+    <string name="check_dock_sentence_empty">A nova tela inicial.</string>
+    <string name="check_press_home">Aperte só Home no controle, uma vez. Não abra mais nada na TV.</string>
+    <string name="check_live_ok">O Home abre a nova tela</string>
+    <string name="check_live_pending_cd">Ainda não verificado</string>
+    <string name="check_live_done_cd">Verificado</string>
+    <string name="check_countdown_text">Se não tivermos notícias suas, reativamos a tela inicial da própria TV por conta própria. Nada com que se preocupar.</string>
+    <string name="check_thumbnail_note">Se você não consegue ver a TV, a imagem acima é o que ela mostra agora.</string>
+    <string name="check_no_thumbnail_note">Não conseguimos buscar uma imagem; olhe para a TV, por favor.</string>
+    <string name="check_yes">Sim, estou vendo</string>
+    <string name="check_no">Não, reative a anterior</string>
+
+    <!-- S4c Stopped: a tela inicial da própria TV voltou (UX 4.7). -->
+    <string name="stop_show_details">Mostrar detalhes</string>
+    <string name="stop_report">Relatar um problema</string>
+    <string name="stop_home_wait_hint">Espere alguns segundos.</string>
+    <string name="stop_home_setupwraith_title">A tela inicial da própria TV voltou</string>
+    <!-- UX finding 16: o botão principal mantém a tela inicial da própria TV -->
+    <string name="stop_home_setupwraith_secondary">Manter a tela inicial da própria TV</string>
+    <!-- D3: o assistente salvou o Wi-Fi da TV, então nunca é desativado. -->
+    <string name="stop_home_setupwraith_wifi_body">O Wi-Fi da sua TV foi salvo pelo assistente de configuração dela, então desativar o assistente faria esquecê-lo. Para tentar a troca, primeiro esqueça todas as redes Wi-Fi salvas na TV e conecte-se à sua de novo. Só o cabo não muda isso.</string>
+    <string name="stop_home_setupwraith_wifi_secondary">Já fiz isso, tentar de novo</string>
+    <!-- RF-LAUNCHER-240 F6: a TV não soube dizer quem salvou o Wi-Fi -->
+    <string name="stop_home_setupwraith_wifi_unknown_body">Não conseguimos verificar quem salvou o Wi-Fi desta TV, então deixamos o assistente de configuração dela ativo para manter o Wi-Fi seguro.</string>
+    <string name="stop_home_other_launcher_title">A tela inicial da própria TV voltou</string>
+    <string name="stop_home_other_launcher_body">Outro app de tela inicial, {launcher}, está no comando do Home. Não desativamos apps que não conhecemos. Escolha qual você quer.</string>
+    <string name="stop_home_other_launcher_primary">Usar a nova tela inicial</string>
+    <string name="stop_home_other_launcher_secondary">Manter {launcher}</string>
+    <!-- Issue #629: a verificação voltou porque uma página de Configurações estava aberta na TV. -->
+    <string name="stop_home_settings_open_body">Uma página de Configurações estava aberta na TV durante a verificação, então reativamos a tela inicial da própria TV por segurança. Não há nada de errado com a sua TV. Tente de novo e, desta vez, aperte só Home no controle.</string>
+    <!-- Issues #3221, #3101, #2851: a TV encerrou a instalação e está com pouco espaço. -->
+    <string name="stop_home_low_storage_body">A TV está quase sem espaço ({free, plural, other {# MB}} livres), então a nova tela inicial não pôde ser instalada. A tela inicial da própria TV continua, e tudo o mais que fizemos foi mantido. Libere espaço na TV em Configurações &gt; Armazenamento e execute a Configuração de novo.</string>
+    <!-- Issues #3301, #3305: apps de tela inicial instalados empatam com o nosso. -->
+    <string name="stop_home_chooser_body">{count, plural, one {Outro app de tela inicial está instalado na TV ({names}), então o Android perguntou qual tela inicial usar e a troca não pôde terminar. Reativamos a tela inicial da própria TV. Desinstale esse app na TV e execute a Configuração de novo.} other {Outros apps de tela inicial estão instalados na TV ({names}), então o Android perguntou qual tela inicial usar e a troca não pôde terminar. Reativamos a tela inicial da própria TV. Desinstale-os na TV e execute a Configuração de novo.}}</string>
+    <string name="stop_home_unknown_title">A tela inicial da própria TV voltou</string>
+    <string name="stop_home_unknown_body">Não conseguimos fazer a nova tela inicial assumir nesta TV, então reativamos a da própria TV. Tudo o mais que fizemos foi mantido. Para tentar de novo depois, abra Tela inicial desta TV, ou nos envie um relatório para olharmos este modelo.</string>
+    <string name="stop_home_unknown_primary">Relatar um problema</string>
+    <string name="stop_home_unknown_secondary">OK</string>
+    <string name="stop_home_user_said_no_title">A tela inicial da própria TV voltou</string>
+    <string name="stop_home_user_said_no_body">Reativada. Havia algo errado ou você só queria olhar primeiro?</string>
+    <string name="stop_home_user_said_no_primary">Tentar de novo</string>
+    <string name="stop_home_user_said_no_secondary">Algo parecia errado</string>
+    <string name="stop_home_timed_out_title">A tela inicial da própria TV voltou</string>
+    <string name="stop_home_timed_out_body">Reativando a tela inicial da própria TV... Pronto. Sua TV está como estava. Para tentar de novo depois, abra Tela inicial desta TV.</string>
+    <string name="stop_home_timed_out_body_off">{count, plural, one {Reativando a tela inicial da própria TV... Pronto. # coisa continua desativada, e a tela inicial está como estava. Para tentar de novo depois, abra Tela inicial desta TV.} other {Reativando a tela inicial da própria TV... Pronto. # coisas continuam desativadas, e a tela inicial está como estava. Para tentar de novo depois, abra Tela inicial desta TV.}}</string>
+    <string name="stop_home_timed_out_primary">OK</string>
+    <string name="stop_home_timed_out_secondary">Tentar de novo</string>
+
+    <!-- Stop: undone -->
+    <string name="stop_step_failed_title">Paramos</string>
+    <string name="stop_step_failed_body">{total, plural, other {Um passo não funcionou, então paramos depois de desativar {done} de #. Nada mais foi alterado.}}</string>
+    <string name="stop_undone_title">Desfizemos o que fizemos</string>
+    <string name="stop_undone_body">Sua TV está como estava. Você pode executar a Configuração de novo quando quiser.</string>
+    <string name="stop_undone_primary">OK</string>
+    <string name="stop_undone_secondary">Mostrar detalhes</string>
+
+    <!-- S4d Stopped: conexão perdida no meio do plano (UX 4.14) -->
+    <string name="stop_connection_lost_title">A TV parou de responder</string>
+    <string name="stop_connection_lost_body">{total, plural, one {A TV parou de responder depois que desativamos {done} de # coisa. Normalmente ela volta em alguns segundos.} other {A TV parou de responder depois que desativamos {done} de # coisas. Normalmente ela volta em alguns segundos.}}</string>
+    <string name="stop_connection_lost_reconnecting">Reconectando...</string>
+    <string name="stop_connection_lost_back">Voltou. Continuar?</string>
+    <string name="stop_connection_lost_primary">Continuar com o resto</string>
+    <string name="stop_connection_lost_secondary">Parar aqui</string>
+    <string name="stop_connection_lost_tertiary">Desfazer o que fizemos</string>
+    <string name="stop_connection_lost_suspect">Reativamos \"{name}\", parece que ele cuida do Wi-Fi nesta TV. Continuando sem ele.</string>
+    <string name="stop_connection_lost_gone_body">A TV continua sem responder. Verifique se ela está ligada e no mesmo Wi-Fi que este celular.</string>
+    <string name="stop_connection_lost_keep_trying">Continuar tentando</string>
+
+    <!-- S4e Resume after process death (UX 4.9, 4.14) -->
+    <string name="stop_resume_title">Estávamos no meio da configuração de {tv}</string>
+    <string name="stop_resume_body">{total, plural, one {{done} de # coisa está desativada; a tela inicial ainda não foi alterada. Continuar?} other {{done} de # coisas estão desativadas; a tela inicial ainda não foi alterada. Continuar?}}</string>
+    <string name="stop_resume_primary">Continuar</string>
+    <string name="stop_resume_secondary">Desfazer o que fizemos</string>
+    <string name="stop_resume_tertiary">Deixar como está</string>
+    <string name="stop_resume_home_title">Reativamos a tela inicial da própria TV</string>
+    <string name="stop_resume_home_body">Reativamos a tela inicial da própria TV por segurança. Tentar a troca de novo?</string>
+    <string name="stop_resume_home_primary">Tentar a troca de novo</string>
+    <string name="stop_resume_home_secondary">Deixar como está</string>
+    <string name="stop_resume_change_title">Estávamos no meio de uma alteração em {tv}</string>
+    <string name="stop_resume_change_body">Parou antes de terminar. Continuar com o resto ou desfazer o que fizemos?</string>
+    <string name="stop_reconnect_home_body">Reconecte-se à TV para reativar a tela inicial dela. Faremos isso assim que {tv} responder.</string>
+
+    <!-- Stop: install failure (UX 4.14) -->
+    <string name="stop_install_failed_title">A nova tela inicial não pôde ser instalada</string>
+    <string name="stop_install_failed_body">A TV está sem espaço: {free, plural, other {# MB}} livres, {needed, plural, other {# MB}} necessários. Limpamos os caches e tentamos de novo. Ainda não deu. A limpeza está feita; para tentar a tela inicial depois, libere espaço em Configurações &gt; Armazenamento e execute a Configuração de novo.</string>
+    <string name="stop_install_failed_generic_body">A TV não aceitou a nova tela inicial. A limpeza está feita; você pode executar a Configuração de novo depois para tentar a tela inicial mais uma vez.</string>
+    <string name="stop_install_failed_primary">OK</string>
+    <string name="stop_install_failed_secondary">Mostrar detalhes</string>
+
+    <!-- Stop: a TV não voltou (UX 4.8) -->
+    <string name="stop_not_back_title">A TV não voltou</string>
+    <string name="stop_not_back_body">Se a TV estiver travada no logotipo: segure o botão liga/desliga da própria TV (não o do controle) por 10 segundos e ligue-a de novo. Se aparecer uma tela dizendo \"Can\'t load Android system\", escolha Try again. Não escolha a restauração de fábrica; ela não é necessária.</string>
+    <string name="stop_not_back_auto">Assim que a TV voltar ao Wi-Fi, vamos reconectar e reativar a tela inicial da própria TV automaticamente, para você decidir o que fazer com calma.</string>
+    <string name="stop_not_back_primary">Já ligou de novo</string>
+    <string name="stop_not_back_secondary">Ajude-me</string>
+
+    <!-- S5 Done -->
+    <string name="done_title">Sua TV está pronta</string>
+    <!-- 0.4.7 (PM 4): a TV mantém a própria tela inicial, então o sinal é pela limpeza -->
+    <string name="done_title_kept">Limpeza concluída</string>
+    <string name="done_title_nothing">Nada foi alterado</string>
+    <string name="done_body_nothing">Não restava nada para desativar, então sua TV está exatamente como estava.</string>
+    <string name="done_body_nothing_kept">Tudo o que tentamos desativar continuou ativo, então sua TV está exatamente como estava.</string>
+    <string name="done_body_nothing_stopped">A Configuração parou antes de qualquer alteração, então sua TV está exatamente como estava.</string>
+    <string name="done_body_nothing_unknown">Não tínhamos certeza sobre nada nesta TV, então ela está exatamente como estava. Ajude a adicionar esta TV, e uma versão futura poderá fazer mais.</string>
+    <string name="done_hero_cd">Uma tela inicial limpa com um sinal de visto de vidro</string>
+    <string name="done_body">{count, plural, =0 {Nova tela inicial ativa. Tudo pode ser reativado.} one {# coisa desativada. Nova tela inicial ativa. Tudo pode ser reativado.} other {# coisas desativadas. Nova tela inicial ativa. Tudo pode ser reativado.}}</string>
+    <string name="done_body_helper">{count, plural, =0 {O botão Home abre a nova tela inicial. A da própria TV continua ativa, então a transmissão continua funcionando. Tudo pode ser reativado.} one {# coisa desativada. O botão Home abre a nova tela inicial. A da própria TV continua ativa, então a transmissão continua funcionando. Tudo pode ser reativado.} other {# coisas desativadas. O botão Home abre a nova tela inicial. A da própria TV continua ativa, então a transmissão continua funcionando. Tudo pode ser reativado.}}</string>
+    <string name="done_body_no_home">{count, plural, one {# coisa desativada. Tudo pode ser reativado.} other {# coisas desativadas. Tudo pode ser reativado.}}</string>
+    <!-- 0.4.7 (UX finding 6, PM 4): abertura numa TV que mantém a própria tela inicial -->
+    <string name="done_body_home_kept">{count, plural, =0 {A TV mantém a própria tela inicial, então ela vai parecer a mesma. Tudo pode ser reativado.} one {# coisa desativada. A TV mantém a própria tela inicial, então ela vai parecer a mesma. Tudo pode ser reativado.} other {# coisas desativadas. A TV mantém a própria tela inicial, então ela vai parecer a mesma. Tudo pode ser reativado.}}</string>
+    <string name="done_body_partial">{total, plural, other {{done} de # desativados; a tela inicial não mudou. Tudo pode ser reativado.}}</string>
+    <string name="done_body_partial_home_on">{total, plural, other {{done} de # desativados. Nova tela inicial ativa. Tudo pode ser reativado.}}</string>
+    <string name="done_home_kept_timed_out">A tela inicial da própria TV voltou: a verificação na TV acabou o tempo. Para tentar de novo depois, abra Tela inicial desta TV.</string>
+    <string name="done_home_kept_said_no">A tela inicial da própria TV voltou: você disse que a nova não parecia certa. Para tentar de novo depois, abra Tela inicial desta TV.</string>
+    <string name="done_home_kept">A tela inicial da própria TV voltou: a nova não assumiu. Para tentar de novo depois, abra Tela inicial desta TV.</string>
+    <!-- 0.4.7 (UX finding 18): o envio do visual não chegou à TV -->
+    <string name="done_look_failed">Seu visual não chegou à TV. Envie-o de novo em Tela inicial.</string>
+    <string name="done_restore_saved">Ponto de restauração salvo neste celular ({date})</string>
+    <!-- beta3: execução posterior; o ponto é o da primeira Configuração -->
+    <string name="done_restore_earlier">Ponto de restauração neste celular (de {date})</string>
+    <string name="done_debug_note">A depuração pela rede na TV é desativada quando você toca em Concluir. Da próxima vez, ative-a de novo com o controle.</string>
+    <string name="done_debug_kept">A depuração pela rede na TV continua ativa, como você escolheu</string>
+    <string name="done_skipped">{name} não desativou; é inofensivo.</string>
+    <!-- RF-LAUNCHER-250 F1: desativação recusada porque o app cuida das entradas da TV -->
+    <string name="kept_tv_input">{name}. Mantido: ele cuida das entradas HDMI e do sintonizador da TV.</string>
+    <string name="done_skipped_many">{count, plural, one {# coisa não desativou; é inofensiva.} other {# coisas não desativaram; são inofensivas.}}</string>
+    <string name="done_mibox_usb">Sua porta USB está energizada de novo.</string>
+    <string name="done_add_card_title">Adicionar um cartão à tela inicial</string>
+    <!-- Opcional, nunca um passo da Configuração -->
+    <string name="done_add_card_body">Opcional. Você pode adicionar cartões depois em Cartões e módulos.</string>
+    <string name="done_note_title">Salvar uma nota de restauração para a família</string>
+    <string name="done_finish">Concluir</string>
+    <string name="done_finishing">Desativando a depuração pela rede...</string>
+    <string name="done_finished">Desativando a depuração pela rede... pronto.</string>
+
+    <!-- S5 restart card and flow (D24, UX 4.8) -->
+    <string name="restart_card_title">Reinicie a TV para verificar se tudo continua</string>
+    <string name="restart_card_recommended">2 minutos, recomendado</string>
+    <string name="restart_card_optional">Opcional</string>
+    <string name="restart_button">Reiniciar</string>
+    <string name="restart_getting_ready">{seconds, plural, other {Preparando... # s}}</string>
+    <string name="restart_intro">Reiniciando a TV. Normalmente leva cerca de um minuto. Estamos de olho nela.</string>
+    <string name="restart_progress_off">TV desligada...</string>
+    <string name="restart_progress_starting">Ligando...</string>
+    <string name="restart_progress_found">Encontrada às {time}...</string>
+    <string name="restart_progress_home">A tela inicial é a nova.</string>
+    <!-- 0.4.7 (UX finding 7): a TV mantém a própria tela inicial -->
+    <string name="restart_progress_home_helper">O botão Home abre a nova tela inicial.</string>
+    <string name="restart_progress_home_own">A tela inicial é a da própria TV, como antes.</string>
+    <string name="restart_progress_good">Tudo certo.</string>
+    <!-- 0.4.8: o que o app contou na reinicialização e a confirmação -->
+    <string name="restart_progress_held">A nova tela inicial continuou depois da reinicialização.</string>
+    <string name="restart_progress_failed">A tela inicial da própria TV voltou depois da reinicialização.</string>
+    <string name="done_tell_us">Conte que funcionou</string>
+    <string name="done_tell_us_note">Isso conta para este modelo de TV. Você vê o que vai antes, e nada é enviado até você publicar no GitHub.</string>
+    <string name="done_restart_report_note">Conte para podermos olhar este modelo de TV. O relatório diz o que o app contou.</string>
+    <!-- 0.4.8: "Esta é sua TV agora", captura da TV depois do envio do visual -->
+    <string name="done_tv_now_title">Esta é sua TV agora</string>
+    <string name="done_tv_now_cd">O que a TV mostra agora</string>
+    <string name="done_tv_now_again">Não está certo? Envie de novo</string>
+    <string name="restart_came_back">{count, plural, one {# coisa voltou a ficar ativa depois da reinicialização; desativada de novo.} other {# coisas voltaram a ficar ativas depois da reinicialização; desativadas de novo.}}</string>
+    <string name="restart_slow">Demorando mais que o normal. Algumas TVs demoram para voltar ao Wi-Fi. Se a TV mostrar o logotipo e nada mais, espere mais dois minutos.</string>
+
+    <!-- Stop and undo ask first (Confirmations) -->
+    <string name="confirm_stop_title">Parar agora?</string>
+    <string name="confirm_stop_body">Paramos aqui e reativamos o que alteramos até agora. Sua TV continua segura.</string>
+    <string name="confirm_stop_button">Parar e desfazer</string>
+    <string name="confirm_keep_going">Continuar</string>
+    <string name="confirm_stop_here_title">Parar aqui?</string>
+    <string name="confirm_stop_here_body">Mantemos o que já foi feito e não alteramos mais nada. Sua TV continua segura.</string>
+    <string name="confirm_stop_here_button">Parar aqui</string>
+    <string name="confirm_undo_title">Desfazer as alterações na TV?</string>
+    <string name="confirm_undo_body">Reativamos tudo o que esta alteração fez, para a TV ficar como estava antes. Nada é apagado.</string>
+    <string name="confirm_undo_button">Desfazer as alterações</string>
+    <!-- Versão de teste: cartão antes do plano quando a lista desta TV é candidata. -->
+    <string name="candidate_overline">Versão de teste</string>
+    <string name="candidate_title">A lista desta TV é nova</string>
+    <string name="candidate_body">Fizemos uma lista para esta TV a partir de relatórios do mesmo modelo, mas ninguém a testou ainda. O que ela desativa está listado no plano como sempre, e você pode reativar tudo a partir do Ponto de restauração.</string>
+    <string name="candidate_ask_issue">Se você testar, conte na issue {issue} como foi depois de alguns dias, por favor:</string>
+    <string name="candidate_ask">Se você testar, conte com Relatar um problema como foi depois de alguns dias, por favor:</string>
+    <string name="candidate_check_wifi">Wi-Fi depois de uma reinicialização</string>
+    <string name="candidate_check_remote">Todos os botões do controle, Entrada e voz também</string>
+    <string name="candidate_check_hdmi">Cada entrada HDMI</string>
+    <string name="candidate_check_live_tv">TV ao vivo</string>
+    <string name="candidate_check_casting">Transmissão de um celular</string>
+    <string name="candidate_try">Testar a lista de teste</string>
+    <string name="candidate_careful">Continuar com cuidado, como na 0.3.4</string>
+    <string name="candidate_careful_note">Cuidado significa só aquilo de que temos certeza para TVs desta marca, o mesmo da versão 0.3.4.</string>
+    <!-- RFC-HELPER-1 (versão de teste): interruptor "Ajudante do botão Home" e consentimento. -->
+    <string name="helper_group">Botão Home</string>
+    <string name="helper_row">Ajudante do botão Home</string>
+    <string name="helper_row_note">A tela inicial da própria TV continua ativa; o botão Home abre a nova</string>
+    <string name="helper_row_on">Ativo: o botão Home abre a nova tela inicial, e a da própria TV continua ativa</string>
+    <string name="helper_consent_title">Ajudante do botão Home</string>
+    <string name="helper_consent_keep">A tela inicial da própria TV continua ativa; o botão Home abre a nova. O assistente de configuração dela também continua ativo, então a transmissão e o seu Wi-Fi não são tocados. Um pequeno ajudante dentro da nova tela inicial fica de olho na tela inicial da TV e abre a nova no lugar.</string>
+    <string name="helper_consent_sees">O ajudante é um serviço de acessibilidade do Android. O Android dirá que ele pode ver sua tela e os botões que você aperta. Este pede ao Android só qual app está aberto, não o que está na tela nem os botões apertados. Ele não tem acesso à internet. Faz parte da tela inicial de código aberto de Gathin (github.com/Gathin23/cleanyourtv), o mesmo app que este app instala.</string>
+    <string name="helper_consent_changes">O que muda: você pode ver a tela inicial da própria TV por um momento antes da nova. Se a TV ou um app de limpeza forçar a parada da tela inicial, o ajudante é desativado até você ativá-lo de novo aqui.</string>
+    <string name="helper_consent_off">Você pode desativá-lo quando quiser: aqui, com Desfazer, ou na TV em Configurações &gt; Acessibilidade &gt; Botão Home.</string>
+    <string name="helper_consent_yes">Ativar o ajudante</string>
+    <string name="helper_consent_no">Agora não</string>
+</resources>

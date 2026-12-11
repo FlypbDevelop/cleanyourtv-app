@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Clean Your TV, :feature:modules. Strings em português brasileiro (pt-BR).
+  Toda string com argumento usa ICU MessageFormat com argumentos NOMEADOS entre chaves,
+  formatada pelo ajudante de mensagens do app (android.icu.text.MessageFormat). Sem
+  placeholders printf, sem elementos plurals do Android. Contagens usam o seletor plural.
+  Telas: M3, M3a, M3b, M3c, novo consentimento de atualização e as linhas de falha
+  do índice e do download.
+  Nomes de módulos, nomes de publicadores e textos do índice são dados e nunca entram nestas strings.
+-->
+<resources>
+
+    <!-- Palavras compartilhadas de botões -->
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Pronto</string>
+    <string name="action_undo">Desfazer</string>
+
+    <!-- Pedido de credencial (D17), acionado por "Adicionar a {tv}" -->
+    <string name="gate_title">Confirme que é você</string>
+    <string name="gate_subtitle">Antes de mudarmos qualquer coisa em {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">Não conseguimos confirmar que é você, então nada foi alterado.</string>
+
+    <!-- M3 Cartões e módulos -->
+    <string name="modules_title">Cartões e módulos</string>
+    <string name="modules_state_shown">Visível</string>
+    <string name="modules_state_hidden">Oculto</string>
+    <string name="modules_state_over_limit">Acima do limite</string>
+    <string name="modules_over_limit_note">A tela inicial mostra até oito cartões.</string>
+    <string name="modules_remove">Remover da TV</string>
+    <string name="modules_show_card">Mostrar o cartão</string>
+    <string name="modules_cards_off_note">Os cartões estão desativados na tela inicial desta TV. Mostre um e a TV pede para você confirmar.</string>
+    <string name="modules_update">Atualizar</string>
+    <string name="modules_add">Adicionar</string>
+    <string name="modules_update_available">A versão {version} está disponível</string>
+    <string name="modules_empty">Nenhum cartão ainda. Adicione um para colocá-lo na tela inicial.</string>
+    <string name="modules_normal_app_note">Nesta TV, ele aparece como um app normal</string>
+    <string name="modules_remove_title">Remover {name} de {tv}?</string>
+    <string name="modules_remove_body">Isso tira o app da TV. Sua tela inicial e seus outros cartões continuam como estão.</string>
+    <string name="modules_remove_confirm">Remover</string>
+    <string name="modules_removed">{name} foi removido.</string>
+    <string name="modules_state_cd">{name}: {state}</string>
+
+    <!-- Novo consentimento de atualização (UX 5.4) -->
+    <string name="modules_update_consent">{name} {version} agora também quer: {permissions}. Permitir esta versão?</string>
+    <string name="modules_update_skip">Pular esta versão</string>
+
+    <!-- M3a Adicionar a {tv} -->
+    <string name="addmodule_title">Adicionar a {tv}</string>
+    <string name="addmodule_search_hint">Buscar</string>
+    <string name="addmodule_search_cd">Buscar módulos</string>
+    <string name="addmodule_open_source">Código aberto</string>
+    <string name="addmodule_size">{size, plural, other {# MB}}</string>
+    <string name="addmodule_tier_community">Comunidade</string>
+    <string name="addmodule_tier_verified">Verificado</string>
+    <string name="addmodule_tier_paused">Pausado</string>
+    <string name="addmodule_loading">Carregando a lista...</string>
+    <string name="addmodule_empty">Nenhum módulo corresponde à sua busca.</string>
+    <string name="addmodule_refresh">Atualizar</string>
+    <string name="addmodule_footer">Todos os módulos são feitos por pessoas da comunidade e verificados automaticamente.</string>
+    <string name="addmodule_footer_link">Quem fez cada um</string>
+    <string name="addmodule_tiers_title">Quem fez cada um</string>
+    <string name="addmodule_tiers_community">Comunidade: feito por alguém de fora deste app e verificado automaticamente em relação ao que o autor publicou.</string>
+    <string name="addmodule_tiers_verified">Verificado: uma pessoa identificada revisou aquela versão.</string>
+    <string name="addmodule_tiers_paused">Pausado: os mantenedores pararam de oferecê-lo por enquanto.</string>
+
+    <!-- M3b Detalhe do módulo -->
+    <string name="module_what_title">O QUE ELE PODE FAZER NA TV</string>
+    <string name="module_who_title">QUEM FEZ</string>
+    <string name="module_runs_background">Roda em segundo plano: {reason}</string>
+    <string name="module_no_background">Sem serviço em segundo plano</string>
+    <string name="module_perm_can_cd">{statement}. Ele pode fazer isso.</string>
+    <string name="module_perm_cannot_cd">{statement}. Ele não faz isso.</string>
+    <string name="module_maker">{handle} no GitHub</string>
+    <string name="module_version_line">Versão {version}, lançada em {date}</string>
+    <string name="module_checks">{count, plural, =0 {Verificado automaticamente: o arquivo corresponde ao que o autor publicou e não pede nenhuma permissão.} one {Verificado automaticamente: o arquivo corresponde ao que o autor publicou e pede a # permissão listada acima e nada mais.} other {Verificado automaticamente: o arquivo corresponde ao que o autor publicou e pede as # permissões listadas acima e nada mais.}}</string>
+    <string name="module_not_reviewed">Verificado automaticamente. Ainda não revisado por uma pessoa.</string>
+    <string name="module_key_line">Chave {key}, a mesma que está na TV</string>
+    <string name="module_source">Código-fonte</string>
+    <string name="module_report">Relatar um problema</string>
+    <string name="module_hero_badge">O cartão dele na sua TV</string>
+    <string name="module_add">Adicionar a {tv}</string>
+    <!-- Mostrado antes do primeiro download de complemento (Política de Inclusão do F-Droid, item de segurança 5). -->
+    <string name="module_outside_store">Os complementos são baixados das páginas de lançamento dos autores no GitHub, fora de qualquer loja de apps, e não são compilados nem verificados pelo F-Droid.</string>
+    <string name="module_add_turns_cards_on">Adicioná-lo ativa os cartões na tela inicial desta TV; a TV pergunta antes de o cartão aparecer.</string>
+    <string name="module_paused_reason">Pausado pelos mantenedores: {reason}</string>
+    <string name="module_install_adding">Adicionando {name}...</string>
+    <string name="module_install_downloading">{size, plural, other {Baixando (# MB)...}}</string>
+    <string name="module_install_checking">Verificando se corresponde à cópia do autor...</string>
+    <string name="module_install_installing">Instalando na TV...</string>
+    <string name="module_install_asking">Pedindo à TV para mostrar a pergunta dela...</string>
+    <string name="module_install_failed">Não foi possível instalar {name} na TV. Nada mais foi alterado.</string>
+
+    <!-- M3c Olhe para a TV (pergunta do cartão, D1 e D45) -->
+    <string name="cardprompt_title">Olhe para a TV</string>
+    <string name="cardprompt_art_keep">Manter oculto</string>
+    <string name="cardprompt_art_cd">A TV pergunta: {name} quer um cartão na sua tela inicial. Chave {key}. As opções são Manter oculto e Mostrar cartão.</string>
+    <string name="cardprompt_body">A TV confirma com você para nenhum app conseguir se colocar na tela inicial sem perguntar.</string>
+    <string name="cardprompt_instruction">Escolha \"Mostrar cartão\" com o controle. A chave na TV deve ser {key}, a mesma daqui.</string>
+    <string name="cardprompt_waiting">Aguardando sua resposta na TV...</string>
+    <string name="cardprompt_later">Faça depois: segure o OK no botão Configurações da TV para encontrar Cartões de módulos.</string>
+    <string name="cardprompt_shown">{name} está na tela inicial.</string>
+    <string name="cardprompt_hidden">{name} está instalado e oculto. Ele ainda aparece como um app comum. Você pode mostrar o cartão a qualquer momento em Cartões e módulos.</string>
+    <string name="cardprompt_signer_changed">A nova versão de {name} é assinada com uma chave diferente da anterior. Isso é incomum; a TV pergunta de novo de propósito. Se você não esperava uma atualização, escolha Manter oculto.</string>
+
+    <!-- Falhas da lista de módulos (índice). Calmas, nunca culpam o usuário. -->
+    <string name="index_failure_bad_signature">Não conseguimos confirmar que a lista de módulos é autêntica, então não a usamos. Nada na TV foi mexido.</string>
+    <string name="index_failure_unknown_key">A lista de módulos é assinada com uma chave que não reconhecemos, então não a usamos. Nada na TV foi mexido.</string>
+    <string name="index_failure_revoked_key">A lista de módulos é assinada com uma chave que foi retirada, então não a usamos. Nada na TV foi mexido.</string>
+    <string name="index_failure_bad_keys_file">A lista de chaves confiáveis não passou nas nossas verificações, então não usamos a lista de módulos. Nada na TV foi mexido.</string>
+    <string name="index_failure_expired">A lista de módulos está desatualizada. Conecte-se à internet e atualize-a.</string>
+    <string name="index_failure_rollback">A lista de módulos que recebemos é mais antiga do que a que já temos, então mantivemos a mais nova.</string>
+    <string name="index_failure_malformed">Não conseguimos ler a lista de módulos. Tente de novo daqui a pouco.</string>
+    <string name="index_stale_warning">A lista de módulos pode estar desatualizada; atualize quando estiver online</string>
+
+    <!-- Falhas de download (fetch) -->
+    <string name="fetch_failure_offline">Este celular está sem conexão com a internet agora. Conecte-se e tente de novo.</string>
+    <string name="fetch_failure_host_not_allowed">Esse download não vem de um lugar que usamos, então paramos. Nada foi instalado.</string>
+    <string name="fetch_failure_http_error">O site do download respondeu com um erro ({code}). Tente de novo daqui a pouco.</string>
+    <string name="fetch_failure_too_large">Esse download é maior do que o esperado, então paramos. Nada foi instalado.</string>
+    <string name="fetch_failure_hash_mismatch">O download não corresponde à cópia do autor, então não o instalamos.</string>
+    <string name="fetch_failure_size_mismatch">O download não tem o tamanho que a lista diz, então paramos. Nada foi instalado.</string>
+    <string name="fetch_failure_signer_mismatch">O app é assinado por outra pessoa, não pelo autor da lista, então não o instalamos.</string>
+    <string name="fetch_failure_try_again">Tentar de novo</string>
+
+</resources>

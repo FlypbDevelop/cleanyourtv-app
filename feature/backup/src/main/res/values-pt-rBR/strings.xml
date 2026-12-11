@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Clean Your TV, :feature:backup. Strings em português brasileiro (pt-BR).
+  Toda string com argumento usa ICU MessageFormat com argumentos NOMEADOS entre chaves,
+  formatada pelo auxiliar de mensagens do app (android.icu.text.MessageFormat). Sem
+  placeholders printf, sem elementos plurals do Android. Contagens usam o seletor plural.
+  Telas: M6 Ponto de restauração, prévia e confirmação de desfazer (UX 4.13), exportar,
+  antes de restaurar os padrões de fábrica.
+-->
+<resources>
+
+    <!-- Palavras compartilhadas dos botões -->
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Pronto</string>
+
+    <!-- Confirmação de identidade (D17), pedida por "Reativar tudo" -->
+    <string name="gate_title">Confirme que é você</string>
+    <string name="gate_subtitle">Antes de fazermos qualquer alteração em {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">Não foi possível confirmar que é você, então nada foi alterado.</string>
+
+    <!-- M6 Ponto de restauração -->
+    <string name="restore_title">Ponto de restauração</string>
+    <string name="restore_current">Salvo em {date}</string>
+    <string name="restore_none">Ainda não há ponto de restauração. Um é salvo antes da primeira alteração.</string>
+    <string name="restore_read_failed">Algo deu errado ao ler o ponto de restauração</string>
+    <string name="restore_row_undo">Desfazer tudo</string>
+    <string name="restore_row_undo_sub">Deixar a TV como estava em {date}</string>
+    <string name="restore_row_save">Salvar uma cópia</string>
+    <string name="restore_row_save_sub">Salva um arquivo zip em um local que você escolher.</string>
+    <string name="restore_row_factory">Antes de restaurar os padrões de fábrica</string>
+    <string name="restore_row_factory_sub">Reativa o assistente de configuração, para a TV poder iniciar corretamente depois da redefinição.</string>
+
+    <!-- Desfazer tudo: prévia (UX 4.13) -->
+    <string name="restore_preview_title">Isso deixa a TV como estava em {date}:</string>
+    <string name="restore_preview_things">{count, plural, one {Reativar # item} other {Reativar # itens}}</string>
+    <string name="restore_preview_home">A tela inicial original da TV ({name}) de volta no comando</string>
+    <string name="restore_preview_wizard">Assistente de configuração reativado</string>
+    <!-- RFC-HELPER-1 (build de teste): Desfazer tudo tira o auxiliar do botão Home -->
+    <string name="restore_preview_helper">Auxiliar do botão Home desativado</string>
+    <string name="restore_preview_screensaver">Protetor de tela de relógio de volta ao original da TV</string>
+    <string name="restore_preview_keyboard">Teclado de volta ao original da TV</string>
+    <string name="restore_launcher_title">Nova tela inicial</string>
+    <string name="restore_launcher_keep">Manter instalada como um app comum</string>
+    <string name="restore_launcher_remove">Remover da TV</string>
+    <string name="restore_launcher_remove_note">Remover também apaga as respostas que os cartões dos módulos deram na TV.</string>
+    <string name="restore_preview_button">Reativar tudo</string>
+
+    <!-- Desfazer tudo: folha de confirmação -->
+    <string name="restore_confirm_title">Reativar tudo?</string>
+    <string name="restore_confirm_body">Os anúncios e o rastreamento também voltam. Você pode fazer a limpeza de novo quando quiser.</string>
+    <string name="restore_confirm_button">Reativar tudo</string>
+
+    <!-- Desfazer tudo: andamento e fim -->
+    <string name="restore_working_title">Reativando tudo</string>
+    <string name="restore_working_things">{total, plural, other {Reativando itens: {done} de #...}}</string>
+    <string name="restore_working_home">Colocando a tela inicial original da TV de volta...</string>
+    <string name="restore_working_wizard">Reativando o assistente de configuração...</string>
+    <string name="restore_done_title">Tudo voltou ao que era</string>
+    <string name="restore_done_body">Sua TV está como estava em {date}. O ponto de restauração fica guardado, caso você mude de ideia.</string>
+    <string name="restore_clean_again">Executar a Configuração de novo</string>
+
+    <!-- Antes de restaurar os padrões de fábrica -->
+    <string name="restore_factory_title">Antes de restaurar os padrões de fábrica</string>
+    <string name="restore_factory_body">Restaurar os padrões de fábrica traz de volta o assistente de configuração da TV, então nós o reativamos agora para a TV poder iniciar corretamente depois.</string>
+    <string name="restore_factory_button">Reativar o assistente</string>
+    <string name="restore_factory_working">Reativando o assistente de configuração...</string>
+    <string name="restore_factory_done">O assistente de configuração foi reativado. Você já pode redefinir a TV.</string>
+
+    <!-- Salvar uma cópia (exportar) -->
+    <string name="restore_export_saved">Cópia do ponto de restauração salva.</string>
+    <string name="restore_export_failed">Não foi possível salvar a cópia. Tente outro local.</string>
+
+</resources>

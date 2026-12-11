@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Clean Your TV, :feature:manage. Tradução pt-BR.
+  Toda string com argumento usa ICU MessageFormat com argumentos NOMEADOS entre chaves,
+  formatado pelo auxiliar de mensagens do app (android.icu.text.MessageFormat). Sem placeholders
+  printf, sem elementos plurals do Android. As contagens passam pelo seletor plural.
+  Telas: M1, M1a, M4, M5, M7, M8 e a confirmação de credencial das ações iniciadas nelas.
+  Strings com translatable="false" no original foram omitidas aqui.
+-->
+<resources>
+
+    <!-- Palavras compartilhadas dos botões -->
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Concluído</string>
+    <string name="action_undo">Desfazer</string>
+
+    <!-- Confirmação de credencial (D17) -->
+    <string name="gate_title">Confirme que é você</string>
+    <string name="gate_subtitle">Antes de mudarmos qualquer coisa em {tv}</string>
+    <string name="gate_subtitle_reset_key">Antes de redefinirmos a chave deste celular</string>
+    <string name="gate_subtitle_delete_all">Antes de excluirmos tudo</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">Não conseguimos confirmar que é você, então nada foi alterado.</string>
+
+    <!-- M1 Gerenciar -->
+    <string name="manage_settings_cd">Configurações do app</string>
+    <string name="manage_tv_title">{tv}, {room}</string>
+    <string name="manage_tv_title_noroom">{tv}</string>
+    <string name="manage_state_clean">Limpa</string>
+    <string name="manage_state_original">Original</string>
+    <string name="manage_checked">Verificado em {date}</string>
+    <string name="manage_tv_card_cd">{tv}. {state}. {checked}</string>
+    <string name="manage_thumbnail_cd">A última imagem de {tv}. Toque para atualizar.</string>
+    <!-- 0.4.7 (UX finding 20, PM 11): o único nome do caminho de volta à Configuração, mostrado para toda TV -->
+    <string name="manage_clean_again">Executar a Configuração de novo</string>
+    <string name="manage_level_simple">Simples</string>
+    <string name="manage_level_custom">Personalizado</string>
+    <string name="manage_level_simple_note">Desativa a bagunça de sempre e mantém todo o resto.</string>
+    <string name="manage_level_custom_note">Deixa você escolher cada item.</string>
+    <string name="manage_row_home">Tela inicial</string>
+    <string name="manage_row_home_own">A TV mantém a dela. Veja o motivo</string>
+    <!-- 0.4.7 (UX finding 8): a nova tela inicial está instalada, mas não está em uso -->
+    <string name="manage_row_home_not_in_use">A da própria TV está em uso</string>
+    <!-- 0.4.7 (StockHomeBack): Executar a Configuração de novo é o botão principal nesse caso -->
+    <!-- RFC-HELPER-1 (build de teste): o auxiliar do botão Home está ativado -->
+    <string name="manage_row_home_helper">O botão Home abre ela. A da própria TV continua ativa.</string>
+    <string name="manage_row_home_stock_back">A TV reativou a própria tela inicial.</string>
+    <string name="manage_row_cards">Cartões e módulos</string>
+    <!-- 0.4.7 (UX finding 9): um cartão é instalado como app enquanto a TV mantém a própria tela inicial -->
+    <string name="manage_row_cards_own_home">Mostrados como apps: esta TV mantém a própria tela inicial</string>
+    <string name="manage_row_cards_none">Nenhum cartão ainda</string>
+    <string name="manage_row_switched_off">{count, plural, other {Desativados (#)}}</string>
+    <string name="manage_row_switched_off_sub">Reative qualquer um deles</string>
+    <string name="manage_row_better_back_on">{count, plural, one {É melhor reativar # app} other {É melhor reativar # apps}}</string>
+    <string name="manage_row_leftovers">Verificar o que voltou</string>
+    <string name="manage_row_leftovers_sub">Depois de uma atualização do software da TV</string>
+    <string name="manage_row_restore">Ponto de restauração</string>
+    <string name="manage_row_restore_sub">{date}. Desfaça tudo a partir daqui.</string>
+    <string name="manage_row_tvsettings">Configurações da TV</string>
+    <string name="manage_add_tv">+ Configurar outra TV</string>
+    <string name="manage_offline_banner">Perdemos a TV. Ela ainda está ligada?</string>
+    <string name="manage_reconnect">Reconectar</string>
+    <string name="manage_reconnecting">Reconectando...</string>
+    <!-- 0.4.8: o que o app contou ao longo das reinicializações da TV (Restarts) e o único toque que nos conta -->
+    <string name="manage_restarts_held">{count, plural, one {Se manteve por # reinicialização} other {Se manteve por # reinicializações}}</string>
+    <string name="manage_restarts_ask">Isso conta para este modelo de TV. Você vê o que vai antes.</string>
+    <string name="manage_restarts_told">Você nos contou em {date}. Obrigado.</string>
+    <string name="manage_restarts_tell">Contar que funcionou</string>
+    <string name="manage_restarts_tell_again">Contar de novo</string>
+    <string name="manage_restart_failed">A tela inicial da própria TV voltou depois de uma reinicialização.</string>
+    <string name="manage_restart_failed_body">Conte para nós, para podermos verificar este modelo de TV.</string>
+    <string name="manage_restart_report">Relatar um problema</string>
+
+    <!-- M1a Passo de depuração para uma escrita que retorna (UX 4.3, returning) -->
+    <string name="debugstep_title">Para mudar coisas na TV, a depuração precisa ficar ligada por um momento.</string>
+    <string name="debugstep_body">Na TV: Configurações &gt; Preferências do dispositivo &gt; Opções do desenvolvedor &gt; Depuração USB. Nós cuidamos do resto e desativamos de novo quando terminarmos.</string>
+    <string name="debugstep_note">Você não vai precisar apertar Compilação de novo. As Opções do desenvolvedor continuam desbloqueadas.</string>
+    <string name="debugstep_waiting">Aguardando a TV...</string>
+    <string name="debugstep_connecting">Conectando...</string>
+    <!-- RFC-REACH-1: o passo de depuração diz qual é o caso e o que o app vê -->
+    <string name="debugstep_off_why">Ela está desligada porque nós a desativamos quando terminamos da última vez, como planejado.</string>
+    <string name="debugstep_nowifi_title">Seu celular não está no Wi-Fi</string>
+    <string name="debugstep_nowifi_body">Entre no mesmo Wi-Fi da TV. Nós continuamos sozinhos.</string>
+    <string name="debugstep_allow_title">Olhe para a TV e permita este celular</string>
+    <string name="debugstep_allow_body">A TV está perguntando \"Permitir depuração USB?\". Marque \"Sempre permitir\" e depois escolha Permitir (OK em algumas TVs).</string>
+    <string name="debugstep_allow_code">O código na TV termina em {tail}. Esse é este celular.</string>
+    <string name="debugstep_allow_waiting">Aguardando seu toque na TV...</string>
+    <string name="debugstep_details_show">Mostrar detalhes</string>
+    <string name="debugstep_details_hide">Ocultar detalhes</string>
+    <string name="debugstep_sees">O que o app vê</string>
+    <string name="debugstep_row_wifi">Celular no Wi-Fi</string>
+    <string name="debugstep_row_wifi_no">Entre no mesmo Wi-Fi da TV.</string>
+    <string name="debugstep_row_network">Mesma rede de quando esta TV foi configurada</string>
+    <string name="debugstep_row_network_no">Sua rede mudou desde a configuração. Estamos procurando a TV nesta rede.</string>
+    <string name="debugstep_row_saved">A TV responde no endereço salvo</string>
+    <string name="debugstep_row_saved_no">Ative a Depuração USB na TV. Se já estiver ativada, a TV pode ter um endereço novo.</string>
+    <string name="debugstep_row_found">A TV foi encontrada em outro endereço nesta rede</string>
+    <string name="debugstep_row_found_no">Nada neste Wi-Fi respondeu como esta TV ainda. Continuamos procurando.</string>
+    <string name="debugstep_row_allow">A TV está aguardando você permitir este celular</string>
+    <string name="debugstep_row_allow_yes">Olhe para a TV: marque Sempre permitir e depois escolha Permitir.</string>
+    <string name="debugstep_yes">Sim</string>
+    <string name="debugstep_no">Não</string>
+    <string name="debugstep_checking">Verificando...</string>
+    <string name="debugstep_unknown">Não dá para saber</string>
+    <string name="debugstep_stuck">Ainda nada? Algumas TVs só abrem a porta de depuração pelo Wi-Fi depois de reiniciar, então reinicie a TV uma vez. Algumas também precisam que \"Depuração pela rede\" ou \"Depuração sem fio\" esteja ativada, além da Depuração USB. E a TV pode ter um endereço novo: ele aparece na TV em Configurações &gt; Rede.</string>
+    <string name="debugstep_report">Relatar um problema</string>
+    <string name="debugstep_address">Informar o endereço da TV</string>
+    <string name="debugstep_row_typed">A TV responde no endereço que você digitou</string>
+    <string name="debugstep_row_typed_no">Verifique o endereço na TV em Configurações &gt; Rede. A Depuração USB também precisa estar ativada lá.</string>
+    <string name="details_copy">Copiar detalhes da conexão</string>
+    <string name="details_share">Compartilhar</string>
+    <string name="details_collecting">Verificando o Wi-Fi e suas TVs...</string>
+    <string name="details_copied">Copiado. Cole em uma mensagem ou em uma issue.</string>
+    <string name="details_title">Detalhes da conexão</string>
+    <string name="details_body">Verificamos o Wi-Fi e cada TV salva por cerca de 10 segundos e depois copiamos o que vimos. Inclui os nomes que você deu às suas TVs, mas nunca o nome do Wi-Fi, um endereço completo, um número de série ou uma chave.</string>
+    <string name="appsettings_details">Detalhes da conexão</string>
+    <string name="appsettings_details_note">O que o app vê do seu Wi-Fi e das suas TVs, para copiar ou compartilhar</string>
+
+    <!-- Uma escrita do Gerenciar que pausou e deixou sua execução aberta (R5-W8 O2) -->
+    <string name="openwrite_title">Uma mudança em {tv} não terminou</string>
+    <string name="openwrite_body_lost">A TV parou de responder no meio. Continue com o resto ou desfaça o que fizemos. Até lá, nada mais pode mudar nesta TV.</string>
+    <string name="openwrite_body">Paramos no meio. Continue com o resto ou desfaça o que fizemos. Até lá, nada mais pode mudar nesta TV.</string>
+    <string name="openwrite_body_setup">A configuração de {tv} não terminou. Abra para continuar ou desfazer o que fizemos.</string>
+    <string name="openwrite_not_taken">A TV não respondeu. Verifique se ela está ligada e no mesmo Wi-Fi que este celular e tente de novo.</string>
+    <string name="openwrite_busy">Trabalhando nisso...</string>
+    <string name="openwrite_carry_on">Continuar</string>
+    <string name="openwrite_title_stale">{tv} mudou desde a última vez que a lemos</string>
+    <string name="openwrite_body_stale_nothing">Algo na TV mudou depois que a lemos, então paramos antes de mudar qualquer coisa. Nada foi alterado. Verifique a TV de novo e começaremos a partir do que ela tem agora.</string>
+    <string name="openwrite_body_stale">Algo na TV mudou depois que a lemos, então paramos no meio. Verifique a TV de novo para continuar a partir do que ela tem agora, ou desfaça o que fizemos.</string>
+    <string name="openwrite_check_again">Verificar de novo</string>
+    <string name="openwrite_undo">Desfazer o que fizemos</string>
+    <string name="openwrite_stop">Parar aqui</string>
+    <string name="openwrite_open_setup">Abrir a configuração</string>
+    <string name="openwrite_later">Agora não</string>
+    <string name="openwrite_report">Relatar um problema</string>
+    <string name="openwrite_title_took_home">{app} ficou com o botão Home</string>
+    <string name="openwrite_body_took_home">Depois que {app} voltou a ficar ativo, a TV deu a ele o botão Home, então o Home não abre mais a nova tela inicial. Desative {app} de novo para ter a nova de volta, ou mantenha assim.</string>
+    <string name="openwrite_switch_off_again">Desativar de novo</string>
+    <string name="openwrite_keep_it">Manter assim</string>
+    <!-- 0.4.7 (UX finding 19): um envio de visual que pausou não chegou à TV -->
+    <string name="openwrite_title_look">Seu visual não chegou a {tv}</string>
+    <string name="openwrite_body_look">Nada mais mudou. Envie de novo, ou desfaça para manter o visual que a TV tinha. Até lá, nada mais pode mudar nesta TV.</string>
+    <string name="openwrite_send_again">Enviar de novo</string>
+
+    <!-- M4 Desativados -->
+    <string name="switchedoff_title">{count, plural, other {Desativados (#)}}</string>
+    <string name="switchedoff_intro">Cada um pode ser reativado. Nada é excluído; \"desativado\" significa dormindo.</string>
+    <string name="switchedoff_group_ads">Anúncios e fileiras patrocinadas</string>
+    <string name="switchedoff_group_tracking">Rastreamento e análises</string>
+    <string name="switchedoff_group_nobody">Apps que ninguém pediu</string>
+    <string name="switchedoff_group_brand">Extras — {brand}</string>
+    <string name="switchedoff_group_shop">Loja e modo de demonstração</string>
+    <string name="switchedoff_group_needed">Necessários para a nova tela inicial</string>
+    <string name="switchedoff_group_other">Escolhidos em Personalizar</string>
+    <string name="switchedoff_put_back">Reativar</string>
+    <string name="switchedoff_put_back_cd">Reativar {name}</string>
+    <string name="switchedoff_group_better">É melhor reativar</string>
+    <string name="switchedoff_better_kept">A lista desta TV agora mantém o app ativo.</string>
+    <string name="switchedoff_switch_back_on">Reativar</string>
+    <string name="switchedoff_switch_back_on_cd">Reativar {name}</string>
+    <string name="switchedoff_snackbar">{name} está ativo de novo.</string>
+    <string name="switchedoff_empty">Nada está desativado agora.</string>
+    <string name="switchedoff_empty_sub">Tudo na TV está ativado.</string>
+
+    <!-- M5 Verificar o que voltou -->
+    <string name="leftovers_title">Verificar o que voltou</string>
+    <string name="leftovers_checking">Verificando...</string>
+    <string name="leftovers_found">{count, plural, one {# coisa voltou depois de uma atualização. Desativar de novo?} other {# coisas voltaram depois de uma atualização. Desativar de novo?}}</string>
+    <string name="leftovers_switch_off">Desativar</string>
+    <string name="leftovers_not_now">Agora não</string>
+    <string name="leftovers_none">Nada voltou. Tudo como você deixou.</string>
+    <string name="leftovers_done">Pronto, já desativamos de novo.</string>
+    <string name="leftovers_error">Não conseguimos verificar agora. A TV ainda está ligada?</string>
+    <string name="leftovers_notice">{count, plural, one {# coisa voltou na TV.} other {# coisas voltaram na TV.}}</string>
+    <string name="leftovers_notice_action">Verificar</string>
+
+    <!-- M7 Configurações da TV -->
+    <string name="tvsettings_title">Configurações da TV</string>
+    <string name="tvsettings_name_room">Nome e cômodo</string>
+    <string name="tvsettings_name_label">Nome</string>
+    <string name="tvsettings_room_label">Cômodo</string>
+    <string name="tvsettings_level_label">Nível</string>
+    <string name="tvsettings_level_simple">Simples</string>
+    <string name="tvsettings_level_custom">Personalizado</string>
+    <string name="tvsettings_level_note">Voltar para Simples oculta as opções extras. Sua TV continua como está.</string>
+    <string name="tvsettings_address">Endereço</string>
+    <string name="tvsettings_last_seen">Vista por último em {date}</string>
+    <string name="tvsettings_forget">Esquecer esta TV</string>
+    <string name="tvsettings_forget_explain">Isso exclui o registro desta TV, seus registros de atividades e seus pontos de restauração deste celular. A TV em si não muda, mas você não vai conseguir desfazer a partir deste celular depois.</string>
+    <string name="tvsettings_forget_title">Esquecer {tv}?</string>
+    <string name="tvsettings_forget_confirm">Esquecer esta TV</string>
+    <string name="tvsettings_forget_busy">A Configuração ainda está trabalhando nesta TV. Aguarde terminar ou pare primeiro.</string>
+
+    <!-- M8 Configurações do app -->
+    <string name="appsettings_title">Configurações do app</string>
+    <string name="appsettings_large_text">Texto grande segue o sistema</string>
+    <string name="appsettings_large_text_note">O tamanho do texto segue o tamanho definido nas Configurações do seu celular.</string>
+    <string name="appsettings_haptics">Vibração</string>
+    <string name="appsettings_haptics_note">Pequenos toques quando algo termina ou precisa de você.</string>
+    <string name="appsettings_about">Sobre</string>
+    <string name="appsettings_version">Versão {version}</string>
+    <string name="appsettings_launcher_pin_label">App de tela inicial incluído</string>
+    <string name="appsettings_key_label">Chave do celular</string>
+    <string name="appsettings_key_strongbox">Guardada em um chip de segurança dedicado (StrongBox).</string>
+    <string name="appsettings_key_tee">Guardada no hardware seguro do celular (TEE).</string>
+    <string name="appsettings_key_wrapped">Guardada em software, protegida com uma chave do armazenamento seguro do celular. Este celular não consegue guardá-la em hardware.</string>
+    <string name="appsettings_check_updates">Verificar atualizações</string>
+    <string name="appsettings_checking">Verificando...</string>
+    <string name="appsettings_update_available">{version} está disponível</string>
+    <string name="appsettings_update_open">Abrir a página da versão</string>
+    <string name="appsettings_up_to_date">Você tem a versão mais recente</string>
+    <string name="appsettings_update_error">Não foi possível verificar atualizações</string>
+    <string name="appsettings_licences">Licenças</string>
+    <string name="appsettings_licence_app">Clean Your TV: MIT</string>
+    <string name="appsettings_licence_font">Fonte Outfit: Licença SIL Open Font 1.1</string>
+    <string name="appsettings_licence_apache">Código do dadb e do Shizuku que adaptamos: avisos Apache-2.0</string>
+    <string name="appsettings_licence_pictures">Imagens de visual: trabalho nosso, CC0 1.0 (domínio público); Aurora, Glass e Autumn lake (Ruska), do app de tela inicial do Clean Your TV, MIT</string>
+    <string name="appsettings_licence_bouncycastle">Biblioteca de criptografia Bouncy Castle: Licença Bouncy Castle</string>
+    <string name="appsettings_privacy">Privacidade</string>
+    <string name="appsettings_privacy_text">Nada sai da sua rede, exceto downloads de github.com. O GitHub vê o endereço do seu celular e um agente de usuário genérico. Um relatório só sai do celular quando você mesmo copia, compartilha ou publica.</string>
+    <string name="appsettings_privacy_text_offline">Nada sai da sua rede. O app fala só com a TV que você escolhe e não faz pedidos próprios à internet. Um relatório só sai do celular quando você mesmo copia, compartilha ou publica.</string>
+    <string name="appsettings_report">Relatar um problema</string>
+    <string name="appsettings_report_note">Veja o relatório primeiro e depois compartilhe ou publique no GitHub</string>
+    <string name="appsettings_reset_key">Redefinir minha chave</string>
+    <string name="appsettings_reset_key_note">Todas as TVs vão pedir para confiar neste celular de novo.</string>
+    <string name="appsettings_reset_key_title">Redefinir a chave neste celular?</string>
+    <string name="appsettings_reset_key_confirm">Redefinir minha chave</string>
+    <string name="appsettings_delete_all">Excluir tudo</string>
+    <string name="appsettings_delete_all_note">Exclui todos os registros de TV, registros de atividades, pontos de restauração, o registro de diagnóstico do app e a chave deste celular. As TVs em si não mudam, e você não vai conseguir desfazer a partir deste celular depois.</string>
+    <string name="appsettings_delete_all_title">Excluir tudo neste celular?</string>
+    <string name="appsettings_delete_all_confirm">Excluir tudo</string>
+    <string name="appsettings_delete_all_busy">A Configuração ainda está trabalhando em {tv}. Aguarde terminar ou pare primeiro.</string>
+
+
+    <!-- Parar e desfazer perguntam antes (Confirmations): uma pergunta, uma frase calma, o verbo e um caminho de volta -->
+    <string name="confirm_stop_title">Parar agora?</string>
+    <string name="confirm_stop_body">Paramos aqui e revertemos o que mudamos até agora. Sua TV continua segura.</string>
+    <string name="confirm_stop_button">Parar e desfazer</string>
+    <string name="confirm_keep_going">Continuar</string>
+    <string name="confirm_stop_here_title">Parar aqui?</string>
+    <string name="confirm_stop_here_body">Mantemos o que já foi feito e não mudamos mais nada. Sua TV continua segura.</string>
+    <string name="confirm_stop_here_button">Parar aqui</string>
+    <string name="confirm_undo_title">Desfazer as mudanças na TV?</string>
+    <string name="confirm_undo_body">Revertemos tudo o que esta mudança fez, para a TV ficar como estava antes. Nada é excluído.</string>
+    <string name="confirm_undo_button">Desfazer as mudanças</string>
+
+    <!-- 0.3.2 B1: uma TV não listada no Gerenciar -->
+    <string name="manage_help_add_tv_banner">Nunca vimos esta TV exata antes, então tivemos cuidado com ela. Um relatório curto seu nos ajuda a adicioná-la.</string>
+    <string name="manage_help_add_tv">Ajude a adicionar esta TV</string>
+    <!-- 0.4.7 (must 4): o relatório enviado antes (SentReports) -->
+    <string name="manage_report_sent_banner">Você enviou o relatório desta TV em {date}. Publicaremos na sua issue quando houver novidades.</string>
+    <string name="manage_send_again">Enviar de novo</string>
+    <string name="manage_wizard_home_title">O assistente de configuração pode ficar com o botão Home</string>
+    <string name="manage_wizard_home_body">Reative a tela inicial da própria TV para a TV continuar iniciando normalmente.</string>
+    <string name="manage_wizard_home_button">Reativar</string>
+    <string name="manage_wizard_home_working">Reativando a tela inicial da própria TV...</string>
+
+    <!-- 0.3.2 B1 e B2: a prévia do relatório -->
+    <string name="report_tv_title">Ajude a adicionar esta TV</string>
+    <string name="report_tv_body">Este relatório diz o que esta TV é e com quais apps ela veio, para podermos fazer uma lista para ela. Apps que você mesmo instalou são apenas contados, nunca nomeados.</string>
+    <string name="report_problem_title">Relatar um problema</string>
+    <!-- 0.4.8: "Contar que funcionou", a prévia da confirmação (ReportKind.CONFIRM) -->
+    <string name="report_confirm_title">Contar que funcionou</string>
+    <string name="report_confirm_body">Isso diz que a nova tela inicial se manteve nesta TV, com o modelo da TV e o que o app contou. Nada mais: sem nomes, sem endereços.</string>
+    <string name="report_confirm_unavailable">Ainda não foi contada nenhuma reinicialização nesta TV. Reinicie ela uma vez com o app conectado e tente de novo.</string>
+    <string name="report_confirm_label">O que vai para o GitHub</string>
+    <string name="report_problem_body">Este relatório tem os passos que executamos e um resumo curto da TV, em texto simples. Endereços, números de série, chaves e códigos são removidos antes. Os passos podem nomear apps que desativamos ou tentamos desativar.</string>
+    <string name="report_public">Isso é público se você publicar no GitHub. O app não envia nada sozinho: você escolhe para onde vai.</string>
+    <string name="report_preview_label">O relatório</string>
+    <string name="report_paste_hint">Nós copiamos o relatório e depois abrimos o formulário no GitHub. Cole na caixa que o pede.</string>
+    <string name="report_copy_open">Copiar e abrir o GitHub</string>
+    <!-- 0.3.3 D1: o relatório cabe no link, então o formulário abre com ele já preenchido -->
+    <string name="report_open">Abrir o GitHub</string>
+    <string name="report_in_link_hint">O formulário no GitHub abre com este relatório já nele. Adicione algumas palavras se quiser e depois publique. Nós também copiamos o relatório, caso o formulário abra sem ele.</string>
+    <!-- 0.4.6: o relatório de problema é longo demais para o link, então o formulário recebe as linhas mais recentes do registro -->
+    <string name="report_in_link_short_hint">O formulário no GitHub abre com este relatório nele, só com as linhas mais recentes do registro, para caber. Adicione algumas palavras se quiser e depois publique. Nós também copiamos o relatório inteiro, caso peçamos o resto.</string>
+    <string name="report_too_long">Este relatório é longo demais para entrar sozinho no formulário, então nós copiamos para você. No GitHub, pressione e segure a caixa do relatório, escolha Colar e depois publique.</string>
+    <string name="report_share">Compartilhar</string>
+    <string name="report_loading">Preparando o relatório</string>
+    <string name="report_unavailable">Precisamos ler esta TV uma vez antes de podermos fazer o relatório dela. Configure-a ou conecte-se a ela e tente de novo.</string>
+    <!-- 0.4.7 (must 4): o relatório da TV foi enviado antes; o link da issue depois de colado -->
+    <string name="report_sent_line">Você enviou o relatório desta TV em {date}. Publicaremos na sua issue quando houver novidades. Você pode enviar de novo.</string>
+    <string name="report_sent_issue">Sua issue: {issue}. Abra para ver as novidades.</string>
+    <string name="report_issue_label">Link da sua issue (opcional)</string>
+    <string name="report_issue_hint">Cole o link da issue para onde o relatório foi e nós lembraremos dele aqui.</string>
+    <string name="report_issue_error">Esse não é um link para uma issue deste app no GitHub.</string>
+    <string name="report_issue_save">Lembrar dele</string>
+    <string name="report_issue_open">Abrir a issue</string>
+</resources>

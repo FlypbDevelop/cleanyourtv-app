@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Clean Your TV, :feature:connect. Strings em português brasileiro (pt-BR).
+  Toda string com argumento usa ICU MessageFormat com argumentos NOMEADOS entre chaves,
+  formatada pelo ajudante de mensagens do app (android.icu.text.MessageFormat). Sem
+  placeholders printf, sem elementos plurals do Android. Contagens usam o seletor plural.
+  Telas: S1, S1b, S1c, S2a a S2d, S2x, a folha "Não vejo isso" e os cartões de parada
+  para encontrar e alcançar a TV. O nome do Wi-Fi nunca é mostrado (D19).
+  Strings com translatable="false" no original foram omitidas deste arquivo.
+-->
+<resources>
+
+    <!-- Palavras compartilhadas de botões -->
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+
+    <!-- S1 Boas-vindas. O texto acima do título é o nome do produto, como na tela inicial da TV. -->
+    <string name="welcome_title">Sua TV, organizada.</string>
+    <string name="welcome_body">Desative a bagunça, mantenha os apps que você usa e tenha uma tela inicial tranquila. Cinco minutos. Tudo pode ser reativado.</string>
+    <string name="welcome_hero_cd">Uma tela inicial de TV cheia de fileiras patrocinadas se transforma em uma limpa, com quatro apps na parte de baixo</string>
+    <string name="welcome_looking">Procurando TVs no seu Wi-Fi...</string>
+    <string name="welcome_found_one">Encontramos {name} ({room})</string>
+    <string name="welcome_found_one_noroom">Encontramos {name}</string>
+    <string name="welcome_found_many">{count, plural, one {Encontramos # TV} other {Encontramos # TVs}}</string>
+    <string name="welcome_none_yet">Nenhuma TV ainda. Continue, vamos continuar procurando.</string>
+    <string name="welcome_start">Começar</string>
+    <string name="welcome_returning">Já configurei uma TV antes</string>
+
+    <!-- S1b Qual TV? -->
+    <string name="picker_title">Qual TV?</string>
+    <string name="picker_body">Não tem certeza? A TV que você escolher vai mostrar uma mensagem na tela em instantes.</string>
+    <string name="picker_row">{name}, {room} · {platform}</string>
+    <string name="picker_row_noroom">{name} · {platform}</string>
+    <string name="picker_name_with_suffix">{name} ...{suffix}</string>
+    <string name="picker_platform_android_tv">Android TV {version}</string>
+    <string name="picker_platform_google_tv">Google TV {version}</string>
+    <string name="picker_platform_fire_tv">Fire TV</string>
+    <string name="picker_footer">O celular e a TV precisam estar no mesmo Wi-Fi.</string>
+    <string name="picker_primary">Usar {name}</string>
+    <string name="picker_tertiary">Digitar o endereço da TV</string>
+
+    <!-- S1c Digitar o endereço da TV (folha): as palavras ficam em ui/design (AddressEntry) -->
+
+    <!-- S2a Deixe o celular entrar (passos) -->
+    <string name="door_title">Deixe o celular entrar</string>
+    <string name="door_body">Pegue o controle da TV. Isso leva cerca de um minuto e é a única parte complicada.</string>
+    <string name="door_step_cd">Passo {current} de {total}</string>
+    <string name="door_next">Próximo</string>
+    <string name="door_menu_names_vary">Os nomes dos menus podem ser um pouco diferentes na sua TV.</string>
+    <string name="door_same_wifi">O celular e a TV precisam estar no mesmo Wi-Fi.</string>
+    <string name="door_waiting">Aguardando a TV...</string>
+    <string name="door_connecting">Conectando...</string>
+    <string name="door_still_waiting">Ainda aguardando. A depuração USB foi ativada? Algumas TVs também precisam da depuração pela rede.</string>
+    <string name="door_still_waiting_show_me">Mostrar como</string>
+    <string name="door_change_model">Não é {model}? Trocar de modelo</string>
+    <string name="door_change_model_generic">Não é esta TV? Trocar de modelo</string>
+    <!-- Rodada 3: as palavras do botão terciário do S1b, para uma porta que o Começar abriu no único aparelho encontrado -->
+    <string name="door_not_this_tv">Não é esta TV? Digitar o endereço da TV</string>
+    <string name="door_brand_prompt">Qual é a marca?</string>
+    <string name="door_brand_xiaomi">Xiaomi</string>
+    <string name="door_brand_tcl">TCL</string>
+    <string name="door_brand_sony">Sony</string>
+    <string name="door_brand_hisense">Hisense</string>
+    <string name="door_brand_philips">Philips</string>
+    <string name="door_brand_google">Google</string>
+    <string name="door_brand_amazon">Amazon</string>
+    <string name="door_brand_other">Outra</string>
+    <!-- Depois do botão TCL: o firmware TCL do mercado chinês e a Android TV ou Google TV da TCL precisam de passos diferentes. -->
+    <string name="door_tcl_menus_prompt">Quais menus a TV mostra?</string>
+    <string name="door_tcl_menus_global">Menus em inglês ou no meu idioma</string>
+    <string name="door_tcl_menus_chinese">Menus em chinês</string>
+    <!-- 0.3.6: a porta da TV respondeu, mas a conexão falhou; {kind} é um código curto, como unreachable -->
+    <string name="door_connect_failed_title">A TV respondeu, mas este celular não conseguiu se conectar</string>
+    <string name="door_connect_failed_body">A conexão falhou ({kind}). Vamos continuar tentando enquanto esta tela estiver aberta.</string>
+    <string name="door_connect_failed_hint">Se o ADB de um computador funciona, mas este app não alcança a TV, algo no celular pode estar no caminho: um limite de rede por app (MIUI, Samsung), uma VPN, DNS privado ou dados móveis. Desative por um momento e tente de novo.</string>
+    <!-- 0.4.8: a TV recusou a conexão (refused): nada escuta na porta de depuração dela. {kind} é o código curto, refused -->
+    <string name="door_connect_refused_title">A depuração está desativada na TV</string>
+    <string name="door_connect_refused_body">A TV recusou a conexão ({kind}), então a depuração está desativada nela. Nós a desativamos de propósito quando a Configuração termina, então isso é esperado em uma TV que já configuramos antes.</string>
+    <string name="door_connect_refused_hint">Para ativar de novo: na TV, abra Configurações, depois Preferências do dispositivo ou Sistema, depois Opções do desenvolvedor, e ative a depuração USB. Vamos continuar tentando enquanto esta tela estiver aberta.</string>
+    <string name="door_copy_error">Copiar erro</string>
+    <string name="door_error_copied">Copiado. Cole no relato do problema.</string>
+    <!-- 0.4.6: abaixo de uma conexão que falhou; abre o formulário do GitHub com o lado do celular preenchido. A redação de todo botão de relato. -->
+    <string name="connect_report">Relatar um problema</string>
+    <string name="door_unknown_note">Ainda não conhecemos esta TV exata. Os passos costumam ser os mesmos.</string>
+
+    <!-- Cartões de passos do S2a por família de plataforma (tabela UX 2). Nota para tradutores: use os nomes de menu da própria TV. -->
+    <!-- Android TV 9 a 11 -->
+    <string name="family_atv_step1">Na TV, abra Configurações (a engrenagem, no canto superior direito), depois Preferências do dispositivo > Sobre. Pressione OK em \"Compilação\" sete vezes, até a TV dizer \"Você agora é um desenvolvedor\".</string>
+    <string name="family_atv_step2">Volte uma tela. Abra Opções do desenvolvedor e ative a depuração USB. Se a TV também mostrar \"Depuração pela rede\" ou \"Depuração ADB\", ative essa também.</string>
+    <string name="family_atv_step3">Deixe a TV nesta tela. Seu celular vai se conectar sozinho.</string>
+    <string name="family_atv_extra_shield">Em um Shield, a que importa é a \"Depuração pela rede\".</string>
+    <!-- Google TV 12 a 14 -->
+    <string name="family_gtv_step1">Na TV, abra Configurações, depois Sistema > Sobre. Pressione OK em \"Versão do SO da Android TV\" sete vezes, até a TV dizer \"Você agora é um desenvolvedor\".</string>
+    <string name="family_gtv_step2">Volte uma tela. Abra Sistema > Opções do desenvolvedor e ative a depuração USB e também a depuração sem fio.</string>
+    <string name="family_gtv_step3">Deixe a TV nesta tela. Seu celular vai se conectar sozinho.</string>
+    <!-- Fire TV (Fire OS 7) -->
+    <string name="family_fire_step1">Na TV, abra Configurações > Minha Fire TV > Sobre. Selecione o nome do aparelho sete vezes, até a TV dizer \"Você agora é um desenvolvedor\".</string>
+    <string name="family_fire_step2">Volte uma tela. Abra Opções do desenvolvedor e ative a depuração ADB.</string>
+    <string name="family_fire_step3">Deixe a TV nesta tela. Seu celular vai se conectar sozinho.</string>
+    <!-- TCL China (Android 9) -->
+    <string name="family_tcl_step1">Na TV, abra Configurações > Sobre > 本机信息 e depois pressione Para cima, Para baixo, Para a esquerda e Para a direita no controle.</string>
+    <string name="family_tcl_step2">Aparece uma pequena janela \"ADB\" com um endereço. Deixe-a aberta.</string>
+    <string name="family_tcl_step3">Deixe a TV nesta tela. Seu celular vai se conectar sozinho.</string>
+    <!-- TCL fora da China (menus em inglês ou no idioma da pessoa): os passos da Android TV mais estas linhas nos passos 1 e 2 -->
+    <string name="family_tcl_extra_gtv_step1">Na Google TV: Sistema > Sobre; depois pressione OK em \"Versão do SO da Android TV\" sete vezes.</string>
+    <string name="family_tcl_extra_gtv">Na Google TV, ative também a depuração sem fio.</string>
+    <!-- Marca desconhecida: o caminho genérico da Android TV -->
+    <string name="family_unknown_step1">Na TV, abra Configurações (a engrenagem, no canto superior direito), depois Preferências do dispositivo > Sobre. Pressione OK em \"Compilação\" sete vezes, até a TV dizer \"Você agora é um desenvolvedor\".</string>
+    <string name="family_unknown_step2">Volte uma tela. Abra Opções do desenvolvedor e ative a depuração USB. Se a TV também mostrar \"Depuração pela rede\" ou \"Depuração ADB\", ative essa também.</string>
+    <string name="family_unknown_step3">Deixe a TV nesta tela. Seu celular vai se conectar sozinho.</string>
+
+    <!-- Avisos de perfil do S2a (UX 2 e 4.15) -->
+    <string name="banner_fire">A Fire TV permite desativar anúncios e rastreamento, mas mantém a própria tela inicial. Você ainda ganha a limpeza.</string>
+    <string name="banner_tcl">Esta TV mantém a própria tela inicial (a TCL não permite outras). Você ainda ganha a limpeza.</string>
+    <string name="banner_mibox_usb">Enquanto a depuração estiver ativada, este aparelho desativa a porta USB. Um alto-falante ou disco USB vai parar até terminarmos (desativamos a depuração de novo no final).</string>
+
+    <!-- S2c Olhe para a TV (Permitir) -->
+    <string name="allow_title">Olhe para a TV</string>
+    <string name="allow_body">A TV está perguntando se pode confiar neste celular. Marque \"Permitir sempre\" e depois escolha OK.</string>
+    <!-- As duas partes de allow_body mostradas em text.primary; cada uma precisa aparecer em allow_body exatamente. -->
+    <string name="allow_body_emphasis_always">\"Permitir sempre\"</string>
+    <string name="allow_body_emphasis_ok">OK.</string>
+    <string name="allow_code_label">O código na TV termina em</string>
+    <string name="allow_code_caption">Esse é este celular.</string>
+    <string name="allow_waiting">Aguardando sua confirmação na TV...</string>
+    <string name="allow_still_waiting">Ainda aguardando o OK na TV.</string>
+    <string name="allow_trusted">Autorizado</string>
+    <string name="allow_dont_see">Não vejo isso na TV</string>
+    <string name="allow_art_cd">A caixa \"Permitir depuração USB\" da TV. A impressão digital termina em {tail}.</string>
+
+    <!-- Folha do S2c: Não vejo isso na TV (UX 4.4) -->
+    <string name="notseen_title">Não vejo isso na TV</string>
+    <string name="notseen_hidden">A caixa pode estar escondida atrás de outra tela. Pressione Home no controle e depois Voltar uma vez. Se ainda não estiver lá, vamos perguntar à TV de novo.</string>
+    <string name="notseen_cancelled">Se alguém escolheu Cancelar: desative e ative de novo a depuração USB na TV e depois toque em \"Perguntar à TV de novo\".</string>
+    <string name="notseen_greyed">Se \"Permitir sempre\" estiver apagado na TV, só o OK já basta; vamos perguntar de novo da próxima vez.</string>
+    <string name="notseen_ask_again">Perguntar à TV de novo</string>
+    <string name="notseen_asking">Perguntando à TV de novo...</string>
+    <string name="notseen_restart">A TV não está aceitando o celular. Isso acontece em alguns modelos quando a depuração foi ativada antes de a TV terminar de ligar. Reinicie a TV, ative a depuração de novo e volte.</string>
+    <string name="notseen_restarted">Já reiniciei</string>
+
+    <!-- S2d Conectado e a verificação de identidade "Esta é a sua TV?" (D38) -->
+    <string name="connected_title">Conectado a {tv}</string>
+    <string name="connected_cd">Conectado</string>
+    <string name="identity_question">Esta é a sua TV?</string>
+    <string name="identity_detail">{name}, número de série terminando em {serial}</string>
+    <string name="identity_body">Confira se a imagem é o que sua TV está mostrando agora.</string>
+    <string name="identity_screenshot_cd">O que a TV está mostrando agora</string>
+    <string name="identity_yes">Sim, é a minha</string>
+    <string name="identity_no">Não</string>
+
+    <!-- S2x Pareamento necessário (D9). Os três comandos são código e não são traduzidos. -->
+    <string name="pairing_title">Esta TV precisa de um código de pareamento</string>
+    <string name="pairing_body">Esta versão ainda não consegue digitar códigos de pareamento; a próxima vai conseguir. Se você tiver um computador, faça o pareamento uma vez com o adb e execute adb tcpip 5555; depois volte, que o celular continua daí.</string>
+    <string name="pairing_show_steps">Mostrar os passos no computador</string>
+    <string name="pairing_steps_title">Faça o pareamento uma vez pelo computador</string>
+    <string name="pairing_steps_intro">Na TV, abra Opções do desenvolvedor > Depuração sem fio > Parear aparelho com código de pareamento. Depois execute estes três comandos no computador, um de cada vez.</string>
+    <string name="pairing_steps_note">Use o endereço, as portas e o código de seis dígitos que a TV mostra. Quando o último comando terminar, volte a este app. Depois que a TV reiniciar, execute os dois últimos comandos de novo com a porta que a TV mostrar então; não é preciso parear de novo.</string>
+
+    <!-- Parada: TV não encontrada (UX 4.1, sem nome do Wi-Fi, D19) -->
+    <string name="stop_tv_not_found_title">Nenhuma TV encontrada ainda</string>
+    <string name="stop_tv_not_found_body">Confira se a TV está ligada e no mesmo Wi-Fi que este celular. As TVs podem levar um minuto para aparecer depois de acordar.</string>
+    <string name="stop_tv_not_found_primary">Continuar procurando</string>
+    <string name="stop_tv_not_found_secondary">Digitar o endereço da TV</string>
+    <string name="stop_tv_not_found_tertiary">Ajuda</string>
+    <string name="stop_tv_not_found_help_title">Por que uma TV pode não aparecer</string>
+    <string name="stop_tv_not_found_help_isolation">Wi-Fi de convidados, ou um roteador que mantém os aparelhos separados. Procure no roteador por \"isolamento de AP\" ou \"isolamento de clientes\" e desative.</string>
+    <string name="stop_tv_not_found_help_ethernet">A TV está no cabo de rede (Ethernet) e o celular no Wi-Fi. Na maioria dos roteadores isso funciona, mas alguns mantêm os dois separados. Digitar o endereço da TV contorna isso.</string>
+    <string name="stop_tv_not_found_help_mesh">Um sistema mesh com uma rede de convidados separada. Conecte o celular à rede principal.</string>
+
+    <!-- Parada: rede errada (UX 4.2 com o texto D19) -->
+    <string name="stop_wrong_network_title">O celular e a TV estão em redes diferentes</string>
+    <string name="stop_wrong_network_body">A TV foi vista por último em outra rede. Conecte-se ao mesmo Wi-Fi da TV e a gente continua.</string>
+    <string name="stop_wrong_network_primary">Abrir as configurações de Wi-Fi</string>
+    <string name="stop_wrong_network_secondary">Estou na rede certa, procurar de novo</string>
+    <string name="stop_wrong_network_off_title">Este celular não está no Wi-Fi</string>
+    <string name="stop_wrong_network_off_body">O Wi-Fi está desativado. Só dá para alcançar a TV pelo mesmo Wi-Fi.</string>
+
+    <!-- Parada: identidade mudou (D37) -->
+    <string name="stop_identity_changed_title">Outra TV respondeu neste endereço</string>
+    <string name="stop_identity_changed_body">A TV neste endereço não é a que configuramos como {name}. O endereço dela pode ter mudado, ou outra TV pode ter ficado com ele. Paramos antes de mudar qualquer coisa.</string>
+    <string name="stop_identity_changed_primary">Procurar de novo</string>
+    <string name="stop_identity_changed_secondary">Voltar</string>
+
+    <!-- Parada: shell v2 ausente (F1) -->
+    <string name="stop_tv_not_supported_title">Esta TV ainda não pode ser configurada pelo celular</string>
+    <string name="stop_tv_not_supported_body">A conexão de depuração desta TV é simples demais para o celular fazer mudanças com segurança, então paramos antes de mexer em qualquer coisa. Nada na TV foi alterado.</string>
+    <string name="stop_tv_not_supported_primary">Voltar</string>
+
+</resources>

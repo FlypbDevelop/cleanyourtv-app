@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- As palavras desenhadas dentro da prévia da TV (TvPreview), como a tela inicial da TV
+     as mostra: a saudação do dia conforme a hora (mostrada em maiúsculas), o AM e o PM
+     do relógio e os botões no topo. Português brasileiro (pt-BR). -->
+<resources>
+    <string name="cyt_tv_good_morning">Bom dia</string>
+    <string name="cyt_tv_good_afternoon">Boa tarde</string>
+    <string name="cyt_tv_good_evening">Boa noite</string>
+    <string name="cyt_tv_good_night">Boa noite</string>
+    <string name="cyt_tv_am">AM</string>
+    <string name="cyt_tv_pm">PM</string>
+    <string name="cyt_tv_inputs">Entradas</string>
+    <string name="cyt_tv_wifi">Wi-Fi de casa</string>
+    <string name="cyt_tv_settings">Configurações</string>
+</resources>

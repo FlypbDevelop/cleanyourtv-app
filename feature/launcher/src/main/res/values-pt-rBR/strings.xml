@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Clean Your TV, :feature:launcher. Strings em português brasileiro (pt-BR).
+  Toda string com argumento usa ICU MessageFormat com argumentos NOMEADOS entre chaves,
+  formatada pelo ajudante de mensagens do app (android.icu.text.MessageFormat). Sem
+  placeholders printf, sem elementos plurals do Android. Contagens usam o seletor plural.
+  Telas: M2 Tela inicial, o seletor de tema e a folha do dock (S3b, texto próprio neste módulo).
+  Strings com translatable="false" no original foram omitidas deste arquivo.
+-->
+<resources>
+
+    <!-- Palavras compartilhadas de botões -->
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_done">Pronto</string>
+    <string name="action_undo">Desfazer</string>
+
+    <!-- Pedido de credencial (D17), acionado por "Enviar as minhas de novo" e "Usar a tela inicial da própria TV" -->
+    <string name="gate_title">Confirme que é você</string>
+    <string name="gate_subtitle">Antes de mudarmos qualquer coisa em {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">Não conseguimos confirmar que é você, então nada foi alterado.</string>
+
+    <!-- M2 Tela inicial -->
+    <string name="home_title">Tela inicial</string>
+    <string name="home_row_dock">Dock</string>
+    <!-- O subtítulo da linha Dock quando há fileiras abaixo do dock: os apps do dock e quantos mais -->
+    <string name="home_row_dock_rows">{names}, e mais {count, plural, one {# app} other {# apps}} abaixo</string>
+    <string name="home_row_look">Visual</string>
+    <string name="home_tcl_remote_keys">Na TCL com Google TV, os botões Configurações (engrenagem), Netflix e YouTube do controle não funcionam com a nova tela inicial. Para tê-los de volta, escolha Usar a tela inicial da própria TV.</string>
+    <!-- Issue #3059: uma Google TV de outra marca que não a TCL, cujo botão Configurações do controle pode parar de funcionar -->
+    <string name="home_google_tv_settings_key">Na Google TV, o botão Configurações (engrenagem) do controle abre o painel de configurações da própria Google TV, que em muitas TVs também tem as configurações de imagem e som da entrada que você está assistindo. Com a nova tela inicial, ele pode parar de funcionar. Para tê-lo de volta, escolha Usar a tela inicial da própria TV.</string>
+    <string name="home_row_stock">Usar a tela inicial da própria TV</string>
+    <string name="home_row_stock_note">Traz de volta a tela inicial da própria TV. A nossa continua instalada, então você pode trocar de novo.</string>
+    <string name="home_drift_banner">As configurações da tela inicial na TV mudaram desde que você as definiu.</string>
+    <string name="home_drift_restore">Enviar as minhas de novo</string>
+    <string name="home_applying">Atualizando a tela inicial na TV...</string>
+    <string name="home_snackbar_done">Pronto.</string>
+
+    <!-- 0.3.3 D2 (issue #3): a nova tela inicial não está nesta TV, então não há dock nem visual para mudar.
+         A abertura, depois o porquê (o motivo que a Configuração registrou) e depois o que pode mudar isso, quando algo pode. -->
+    <string name="home_not_on_tv_lead">{tv} mantém a própria tela inicial. O dock e o visual pertencem à nova tela inicial, e ela não está nesta TV.</string>
+    <string name="home_not_on_tv_refuses">A {brand} só permite a própria tela inicial, então a Configuração não adicionou a nossa. A limpeza funciona sem ela.</string>
+    <string name="home_not_on_tv_old_android">A nova tela inicial precisa do Android 8 ou mais novo, então a Configuração não a adicionou. A limpeza funciona sem ela.</string>
+    <string name="home_not_on_tv_unknown_home">Não conhecemos bem o bastante a tela inicial da própria TV para trocá-la com segurança, então a Configuração a deixou como estava.</string>
+    <string name="home_not_on_tv_wizard_wifi">O Wi-Fi desta TV foi salvo pelo assistente de configuração dela. A nova tela inicial precisa do assistente desativado, o que faria a TV esquecer o Wi-Fi, e com o assistente ativado a TV pode travar. Por isso a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_wizard_wifi_unlisted">O Wi-Fi desta TV foi salvo pelo assistente de configuração dela, e ainda não conhecemos esta TV bem o bastante para desativar o assistente com segurança. Com o assistente ativado, uma nova tela inicial pode travar a TV, então a Configuração a deixou como estava.</string>
+    <string name="home_not_on_tv_wizard_wifi_unknown">Não conseguimos verificar quem salvou o Wi-Fi desta TV. A nova tela inicial precisa do assistente de configuração desativado, o que pode fazer a TV esquecer o Wi-Fi, então a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_casting">Neste aparelho Google, a nova tela inicial precisa do assistente de configuração desativado, e aí a transmissão a partir de celulares para de funcionar depois de cada reinicialização. Por isso a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_boot_loop">Nesta família de TVs, o assistente de configuração volta a cada reinicialização e, com a tela inicial da própria TV desativada, a TV pode não ligar. Por isso a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_remote_buttons">Nesta TV, os botões de apps do controle só funcionam pela tela inicial dela, então a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_wizard_stays_on">Não conhecemos esta TV bem o bastante para desativar o assistente de configuração dela e, com o assistente ativado e a tela inicial da própria TV desativada, a TV pode travar. Por isso a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_home_changed">A tela inicial desta TV já tinha sido trocada, por outro app ou por uma mudança anterior, então a Configuração a deixou como estava e não adicionou a nossa. A limpeza funciona sem ela.</string>
+    <!-- beta3: a tela inicial foi deixada como estava pela Configuração com uma versão anterior do app ou outra lista -->
+    <string name="home_not_on_tv_earlier">A Configuração deixou a tela inicial como estava da última vez que foi executada, mas este app mudou desde então e agora pode adicionar a nova tela inicial.</string>
+    <string name="home_not_on_tv_other_home">Outro app de tela inicial está configurado nesta TV, então a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_next_other_home">Para usar a nova, remova esse app e depois execute a Configuração de novo. Ou conte para a gente em \"Relatar um problema\".</string>
+    <!-- beta4: um serviço do sistema também responde ao Home (issue #825) -->
+    <string name="home_not_on_tv_vendor_home">Nesta TV, um serviço do sistema também responde ao botão Home. Uma TV assim não ligou depois que a tela inicial foi trocada, então a Configuração deixou a tela inicial como estava.</string>
+    <!-- beta4: o PatchWall continua ativado enquanto o Mi TV+ ou o conteúdo da web dele está desativado, não por este app (issue #945) -->
+    <string name="home_not_on_tv_patchwall_feeds">O PatchWall está ativado enquanto o Mi TV+ ou o conteúdo da web dele está desativado. Uma TV assim não ligou depois que a tela inicial foi trocada, então a Configuração deixou a tela inicial como estava.</string>
+    <string name="home_not_on_tv_next_patchwall_feeds">Para usar a nova, execute a Configuração de novo e desative o PatchWall em Personalizar.</string>
+    <string name="home_not_on_tv_none">A nova tela inicial não está instalada nesta TV agora.</string>
+    <string name="home_not_on_tv_next_wifi">Para mudar isso, esqueça todas as redes Wi-Fi salvas na TV e depois conecte-se à sua de novo. Só o cabo não muda isso. Depois execute a Configuração de novo.</string>
+    <string name="home_not_on_tv_next_check">Executar a Configuração de novo verifica mais uma vez.</string>
+    <string name="home_not_on_tv_next_home_changed">Se você quiser a nova tela inicial, coloque a tela inicial da própria TV de volta como Home nas configurações da TV e depois execute a Configuração de novo.</string>
+    <string name="home_not_on_tv_next_setup">Execute a Configuração de novo para adicioná-la.</string>
+    <string name="home_not_on_tv_next_list">O que mudaria isso é uma lista feita para esta TV. \"Ajude a adicionar esta TV\" envia o relatório dela para a gente; fazemos a lista a partir de relatórios como o seu e postamos na sua issue quando houver uma para testar.</string>
+    <string name="home_run_setup_again">Executar a Configuração de novo</string>
+    <string name="home_help_add_tv">Ajude a adicionar esta TV</string>
+    <!-- 0.4.6: abre o formulário do GitHub com o motivo de a nova tela inicial não estar nesta TV preenchido -->
+    <string name="home_report">Relatar um problema</string>
+    <!-- 0.4.8: "Esta é a sua TV agora", a captura da TV depois que um visual foi enviado para ela a partir desta página -->
+    <string name="home_tv_now_title">Esta é a sua TV agora</string>
+    <string name="home_tv_now_cd">O que a TV mostra agora</string>
+    <string name="home_tv_now_again">Não está certo? Envie de novo</string>
+    <!-- 0.4.7 (achado de UX 8): instalada, sem uso, depois de uma troca que falhou ou de Usar a tela inicial da própria TV -->
+    <string name="home_installed_lead">A nova tela inicial está instalada, mas não está em uso. Quem manda é a tela inicial da própria TV.</string>
+    <string name="home_installed_body">\"Tentar a troca de novo\" executa a Configuração mais uma vez e verifica a tela inicial com você na TV.</string>
+    <string name="home_installed_rows_note">Aparece quando a nova tela inicial estiver em uso.</string>
+    <string name="home_try_switch_again">Tentar a troca de novo</string>
+    <!-- 0.4.7 (PM 6): uma decisão que a Configuração tomou de propósito não é um defeito -->
+    <string name="home_by_design">Isso é de propósito, não é um defeito: a Configuração decidiu a partir do que a TV é. O que mudaria isso está acima. Se a TV mudou desde então, \"Relatar um problema\" ainda chega até a gente.</string>
+    <string name="home_tv_list">Ver quais TVs recebem a nova tela inicial</string>
+    <!-- 0.4.7 (must 4): o relatório enviado antes (SentReports) -->
+    <string name="home_report_sent">Você enviou o relatório desta TV em {date}. Vamos postar na sua issue quando houver novidades. Você pode enviá-lo de novo.</string>
+    <!-- Abaixo das linhas Dock e Visual (look2, especificação 11.1): um envio do celular substitui o que foi
+         alterado nas configurações do Launcher da própria TV (launcher 2.4 e mais novo). -->
+    <string name="home_tv_changes_note">As configurações alteradas na própria TV são substituídas quando você envia daqui.</string>
+    <!-- Linha Visual do look2: o que foi enviado por último e quantos apps em cada fileira -->
+    <string name="home_row_look_summary_picture">{style} com {picture}</string>
+    <string name="home_row_look_summary_photo">{style} com a sua foto</string>
+    <string name="home_row_look_summary_none">{style}, sem imagem</string>
+    <string name="home_row_look_columns">{count, plural, one {# app em cada fileira} other {# apps em cada fileira}}</string>
+    <string name="home_row_look_sending">Enviando...</string>
+    <!-- look2: um envio de visual que falhou mantém o rascunho; Abrir Visual o reabre -->
+    <string name="home_look_failed">O visual não chegou à TV.</string>
+    <string name="home_look_failed_open">Abrir Visual</string>
+
+    <!-- M2 Atualizar a tela inicial (D4): uma versão mais nova da nossa tela inicial, instalada por cima da antiga -->
+    <string name="home_row_update">Atualizar a tela inicial</string>
+    <string name="home_row_update_note">A versão {version} está pronta. Seu dock e seu visual continuam como estão.</string>
+    <string name="home_update_preview_title">Atualizar a tela inicial?</string>
+    <string name="home_update_preview_body">Vamos instalar a versão {version} por cima da que está na TV. O dock, o visual e as respostas sobre os cartões continuam. Se ela for a tela inicial da TV agora, ela reinicia uma vez.</string>
+    <string name="home_update_confirm">Atualizar</string>
+    <string name="home_update_done">A tela inicial está atualizada: versão {version}.</string>
+
+    <!-- M2 Usar a tela inicial da própria TV: prévia e depois a narração -->
+    <string name="home_stock_preview_title">Usar a tela inicial da própria TV?</string>
+    <string name="home_stock_preview_body">Vamos reativar a tela inicial da própria TV e defini-la como a tela inicial. A nova tela inicial continua instalada.</string>
+    <string name="home_stock_confirm">Usar a da própria TV</string>
+    <string name="home_stock_working">Reativando a tela inicial da própria TV...</string>
+    <string name="home_stock_done">A tela inicial da própria TV voltou. A nossa continua instalada.</string>
+
+    <!-- M2 Visual (seletor de tema) -->
+    <string name="theme_default">Padrão</string>
+    <string name="home_look_ended_banner">{picture} terminou. Colocar a sua imagem anterior de volta na TV?</string>
+    <string name="home_look_ended_restore">Colocar de volta</string>
+
+    <!-- S3b Seu dock (folha) -->
+    <string name="dock_title">Seu dock</string>
+    <string name="dock_body">Até {count, spellout} na parte de baixo. Arraste um app pelos pontinhos para mudar a ordem.</string>
+    <string name="dock_waiting">{count, plural, one {# app espera} other {# apps esperam}} na grade até você escolher mais apps em cada fileira em Visual.</string>
+
+    <!-- RFC-HELPER-1 (versão de teste): o cartão do ajudante do botão Home (PLAN 4.6). -->
+    <string name="helper_card_title">Ajudante do botão Home</string>
+    <string name="helper_card_on">O botão Home abre a nova tela inicial por meio de um pequeno ajudante. A da própria TV continua ativada, então a transmissão continua funcionando.</string>
+    <string name="helper_card_off_by_tv">A TV desativou o ajudante (uma reinicialização ou um app de limpeza). Execute a Configuração de novo para ativá-lo de novo.</string>
+    <string name="helper_card_no_redirect">O ajudante está ativado, mas o visual na TV não nomeia a tela inicial da TV, então ele não faz nada. Desative-o ou execute a Configuração de novo.</string>
+    <string name="helper_card_redirect_only">A nova tela inicial está configurada para o ajudante, mas o ajudante está desativado. Execute a Configuração de novo para ativá-lo de novo.</string>
+    <string name="helper_card_escape">Na TV: Configurações &gt; Acessibilidade &gt; Botão Home também o desativa.</string>
+    <string name="helper_card_apps_only">A Google TV continua rodando em segundo plano. O modo Somente apps dela a deixa mais quieta, mas também desativa a Busca e o Assistente; você pode ativá-lo nas configurações da TV.</string>
+    <string name="helper_card_switch_off">Desativar</string>
+</resources>
